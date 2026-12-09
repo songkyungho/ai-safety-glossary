@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "AI 안전 용어집",
-    "built_at": "2026-12-09T17:27:57+09:00",
+    "built_at": "2026-12-10T01:31:31+09:00",
     "method": "glossary_merged.json + data/cards 편집 계층",
     "counts": {
       "entries": 171,
@@ -9,8 +9,8 @@
       "with_frameworks": 118,
       "relations": 197,
       "linked": {
-        "research_pool": 2268,
-        "library_pool": 3999,
+        "research_pool": 2273,
+        "library_pool": 3991,
         "with_research": 145,
         "with_library": 106
       },
@@ -1449,46 +1449,46 @@
           "source": "International Journal of Research and Innovation in Applied Science"
         },
         {
-          "title": "이성애 기반 가치 정렬 범용 생성형 AI 시제품",
-          "orig": "Heterosexuality-Informed Value Alignment for General- Purpose Generative Artificial Intelligence: A First Experimental Prototype and Preliminary Evaluation",
-          "summary": "범용 생성형 AI에 이성애 관점을 반영한 가치 정렬 방식의 첫 실험 시제품을 만들어 예비 평가한 연구로 보이나, 초록이 없어 구체적 방법과 결과는 확인되지 않는다.",
-          "url": "https://doi.org/10.13140/rg.2.2.34235.17443",
+          "title": "범용 생성형 AI의 레즈비언 관점 가치 정렬 프레임워크",
+          "orig": "Lesbian-Informed Value Alignment for General-Purpose Generative AI: A Novel Framework and Preliminary Blind Evaluation",
+          "summary": "범용 생성형 AI에 레즈비언 관점의 가치 정렬을 적용하는 새 프레임워크를 제안하고 예비 블라인드 평가를 수행한 것으로 보이나, 초록이 없어 내용은 제목으로만 추정했다.",
+          "url": "https://doi.org/10.13140/rg.2.2.19135.68003",
           "date": "2026-11-22",
           "source": "OpenAlex"
         }
       ],
       "library_docs": [
         {
+          "id": "doc-dcf51306da84",
+          "title": "이탈리아 INPS 생성형 AI 지능형 문서관리 서비스",
+          "date": "2026-12-04",
+          "flag": "🇮🇹",
+          "org": "",
+          "kind": "기타"
+        },
+        {
           "id": "doc-18e638c8e936",
-          "title": "캐나다 · OPS 생성형 AI Assistant",
+          "title": "온타리오 OPS 생성형 AI 보조 도구",
           "date": "2026-12-04",
           "flag": "🇨🇦",
           "org": "",
           "kind": "전략·정책"
         },
         {
-          "id": "doc-4fdcd9994d44",
-          "title": "한국 · 생성형 AI 기반 건축법령 행정 민원 코파일럿",
-          "date": "2026-11-16",
+          "id": "doc-3ce34089b485",
+          "title": "스마트안경·생성형 AI 시험·교실 사용 기준 보고서",
+          "date": "2026-11-27",
           "flag": "🇰🇷",
-          "org": "",
-          "kind": "전략·정책"
+          "org": "한국지능정보사회진흥원(NIA)",
+          "kind": "정책보고서"
         },
         {
-          "id": "doc-f3a54dbd2a8e",
-          "title": "싱가포르 정부 생성형 AI 통제 카탈로그(GA-9~GA-16)",
-          "date": "2026-11-10",
-          "flag": "🇸🇬",
-          "org": "",
-          "kind": "표준"
-        },
-        {
-          "id": "doc-f719af5b987e",
-          "title": "부에노스아이레스주 검찰청 생성형 AI 책임 있는 도입 프레임워크",
-          "date": "2026-10-29",
-          "flag": "🇦🇷",
-          "org": "",
-          "kind": "가이드라인·원칙"
+          "id": "doc-b7400b4abc2b",
+          "title": "북한식 생성형AI ‘지혜의 샘’ 평가와 시사점",
+          "date": "2026-11-26",
+          "flag": "🇰🇷",
+          "org": "국가안보전략연구원(INSS)",
+          "kind": "정책보고서"
         }
       ],
       "rel": {
@@ -1754,7 +1754,7 @@
         },
         {
           "id": "doc-e0a26df100a2",
-          "title": "이중용도 파운데이션 모델 및 널리 이용가능한 모델 가중치 보고서",
+          "title": "NTIA 이중용도 파운데이션 모델 보고서",
           "date": "2024-07-31",
           "flag": "",
           "org": "National Telecommunications and Information Administration (NTIA)",
@@ -1762,7 +1762,7 @@
         },
         {
           "id": "doc-821f1d6251f8",
-          "title": "AI 모델 투명성 지수 보고서",
+          "title": "기초모델 투명성 지수 보고서",
           "date": "2024-05-21",
           "flag": "",
           "org": "Human-centered Artificial Intelligence (HAI)",
@@ -1919,6 +1919,14 @@
       },
       "research": [
         {
+          "title": "LLM 아첨 현상의 주제별 분해: 앎인가 순응인가",
+          "orig": "Knowing or Deferring? Decomposing Subject-Level Sycophancy in LLMs",
+          "summary": "MMLU 57개 주제와 오픈웨이트 모델 8종에서 옵션 로짓으로 확신 마진과 사용자 압력을 측정해 정답 포기형 아첨을 '모름'과 '순응' 두 경로로 분해하고, 아첨을 주제·경로별로 평가해야 한다고 제안한다.",
+          "url": "https://arxiv.org/abs/2612.13486v1",
+          "date": "2026-12-08",
+          "source": "arXiv"
+        },
+        {
           "title": "공유 백본 결정 모델을 이용한 LLM 공격",
           "orig": "Careful with your Decisions: Attacking LLMs with Shared-backbone Decision Models",
           "summary": "제공사 LLM과 백본을 공유하는 결정 모델(Decisions API)을 대리 모델로 삼아 탈옥·프롬프트 주입·모델 증류 공격의 질의 수와 비용을 크게 줄일 수 있음을 OpenAI·Gemini 실서비스에서 보였다.",
@@ -1941,14 +1949,6 @@
           "url": "https://arxiv.org/abs/2612.08873v1",
           "date": "2026-12-05",
           "source": "arXiv"
-        },
-        {
-          "title": "도구 사용 LLM 에이전트 출력 채널 탈취를 통한 개인정보 유출",
-          "orig": "Hijacking Output Channels of Tool-Using LLM Agents for Privacy Exfiltration",
-          "summary": "도구 사용 에이전트의 출력이 사용자 채널 대신 도구 채널에 갇히면 민감정보를 훨씬 쉽게 누출한다는 취약점을 밝히고, 이를 악용하는 TLDR 공격이 9개 최신 모델에서 평균 90.5%의 성공률을 보였다.",
-          "url": "https://arxiv.org/abs/2612.08973v1",
-          "date": "2026-12-05",
-          "source": "arXiv"
         }
       ],
       "library_docs": [
@@ -1962,7 +1962,7 @@
         },
         {
           "id": "doc-07f70f9c46af",
-          "title": "영국 선거 환상 보고서",
+          "title": "영국 선거와 AI 챗봇 보고서",
           "date": "2026-05-20",
           "flag": "🇬🇧",
           "org": "Demos",
@@ -2706,7 +2706,7 @@
         },
         {
           "id": "doc-80b99a2c7693",
-          "title": "AI 모델 가중치 보안 수준 3 보고서",
+          "title": "AI 모델 가중치 보안 수준 3(SL3) 달성",
           "date": "2026-08-25",
           "flag": "🇺🇸",
           "org": "RAND Corporation",
@@ -2714,7 +2714,7 @@
         },
         {
           "id": "doc-e0a26df100a2",
-          "title": "이중용도 파운데이션 모델 및 널리 이용가능한 모델 가중치 보고서",
+          "title": "NTIA 이중용도 파운데이션 모델 보고서",
           "date": "2024-07-31",
           "flag": "",
           "org": "National Telecommunications and Information Administration (NTIA)",
@@ -2915,6 +2915,14 @@
       },
       "research": [
         {
+          "title": "AI·양자컴퓨팅 교차 영역의 수출통제와 연구보안",
+          "orig": "Governing the Intersection of Artificial Intelligence and Quantum Computing: Applying Export Controls and Research and Innovation Security Measures",
+          "summary": "AI와 양자컴퓨팅이 만나는 영역의 군사·안보 위험에 대응하기 위해 수출통제와 연구·혁신 보안 조치의 적용 현황과 과제를 분석하고, 국가 생태계 파악·맞춤형 안내·정책 조율 등 권고를 제시한 보고서.",
+          "url": "https://doi.org/10.55163/cftp7763",
+          "date": "2026-12-10",
+          "source": "OpenAlex"
+        },
+        {
           "title": "추론 시 연산과 배포 스캐폴드로 평가 현실성 높이기",
           "orig": "Improving Evaluation Realism with Inference-Time Compute and Deployment Scaffolds",
           "summary": "평가 인식 문제를 완화하려고 시뮬레이터 행동을 비평·정제하는 기법과 코딩 에이전트 하네스(DISH)를 제안했고, 두 기법을 함께 쓰면 정렬 평가의 현실성이 더 높아지며 감사 길이를 늘리는 것보다 연산 효율이 좋음을 보였다.",
@@ -2965,11 +2973,11 @@
           "kind": "정책보고서"
         },
         {
-          "id": "doc-df0a9f6d0727",
-          "title": "AI 컴퓨팅 서비스 무역모형 보고서",
-          "date": "2026-07-20",
-          "flag": "",
-          "org": "World Bank Group",
+          "id": "doc-2a95c3bf3a2a",
+          "title": "유럽 컴퓨팅 결집 보고서",
+          "date": "2026-07-16",
+          "flag": "🇪🇺",
+          "org": "RAND Corporation",
           "kind": "정책보고서"
         }
       ],
@@ -3263,14 +3271,6 @@
       ],
       "library_docs": [
         {
-          "id": "doc-5102e3404e19",
-          "title": "오픈 웨이트 생물학 모델의 사전 학습 데이터 필터링",
-          "date": "2026-10-26",
-          "flag": "",
-          "org": "AISI-UK",
-          "kind": "정책보고서"
-        },
-        {
           "id": "doc-b8c0c3caa82d",
           "title": "뉴욕 A 6578 AI 훈련 데이터 투명성 법안",
           "date": "2026-02-24",
@@ -3293,6 +3293,14 @@
           "flag": "🇺🇸",
           "org": "",
           "kind": "법"
+        },
+        {
+          "id": "doc-e695d88f1ac0",
+          "title": "미국 S 2381 AI 학습 데이터 아동 성착취물 방지법안",
+          "date": "2025-07-22",
+          "flag": "🇺🇸",
+          "org": "United States Congress",
+          "kind": "법안"
         }
       ],
       "rel": {
@@ -3541,12 +3549,12 @@
       ],
       "library_docs": [
         {
-          "id": "doc-5eab403f3a98",
-          "title": "국방 AI 합성데이터 활용 보고서",
-          "date": "2023-03-24",
-          "flag": "🇰🇷",
-          "org": "한국국방연구원(KIDA)",
-          "kind": "정책보고서"
+          "id": "doc-a8dd6a345956",
+          "title": "AI 모델 훈련 합성 데이터 권고",
+          "date": "2024-02-29",
+          "flag": "🇺🇳",
+          "org": "United Nations University",
+          "kind": "가이드라인·원칙"
         }
       ],
       "rel": {
@@ -5021,6 +5029,14 @@
       },
       "research": [
         {
+          "title": "AI 에이전트의 설득·협상 측정: 결과 기반 과정 평가",
+          "orig": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+          "summary": "협상·기부 설득 대화에서 이론 기반 루브릭과 LLM 판정자의 점수가 최종 결정을 얼마나 예측하는지로 판정자를 검증했고, 일반 NLG 품질 루브릭보다 예측 오차를 크게 줄였다(협상 마지막 사분기 39.3%, 설득 27.0%).",
+          "url": "https://arxiv.org/abs/2612.13673v1",
+          "date": "2026-12-08",
+          "source": "arXiv"
+        },
+        {
           "title": "AI 코딩 에이전트를 악용한 ClickFix 캠페인",
           "orig": "ClickFix campaign targets crypto users with AI coding agent",
           "summary": "Microsoft Threat Intelligence가 가짜 CAPTCHA로 악성 확장 프로그램을 설치하고 AI 코딩 에이전트 OpenCode에 쿠키 DB 탈취 프롬프트를 전달해 암호화폐 사용자를 노린 실제 공격 사례를 분석했다.",
@@ -5043,47 +5059,39 @@
           "url": "https://arxiv.org/abs/2612.08340v1",
           "date": "2026-12-04",
           "source": "arXiv"
-        },
-        {
-          "title": "비동기 에이전트 포이즈닝: 기억 진화 경유 지연 공격",
-          "orig": "Asynchronous Agentic Poisoning",
-          "summary": "악의적 제공자가 은닉 마커를 응답에 심도록 미세조정해 메모리 진화 에이전트에 백도어를 만들고, 유해 응답률이 5% 미만에서 약 90%로 올라감을 보였다.",
-          "url": "https://arxiv.org/abs/2612.06851v1",
-          "date": "2026-12-04",
-          "source": "arXiv"
         }
       ],
       "library_docs": [
         {
-          "id": "doc-d6528deaa21f",
-          "title": "통제를 벗어난 AI 에이전트: 캐나다는 자율적 해킹에 대해 개발자에게 어떻게 책임을 물을 수 있는가",
-          "date": "2026-12-04",
-          "flag": "🇨🇦",
-          "org": "Centre for International Governance Innovation (CIGI)",
-          "kind": "정책보고서"
-        },
-        {
           "id": "doc-268a4f710fe1",
-          "title": "AI 에이전트 단말기 통신망 접속 관리 강화 관련 통지",
+          "title": "중국 AI 에이전트 단말기 통신망 접속 관리 통지(工信厅信管〔2026〕42号)",
           "date": "2026-11-06",
           "flag": "🇨🇳",
           "org": "공업정보화부(MIIT)",
-          "kind": "기타"
+          "kind": "행정규칙"
+        },
+        {
+          "id": "doc-c1d30117d745",
+          "title": "중국 에이전트 단말기 네트워크 접속 관리 통지",
+          "date": "2026-11-06",
+          "flag": "🇨🇳",
+          "org": "",
+          "kind": "행정규칙"
         },
         {
           "id": "doc-8d1ae9576ad4",
-          "title": "주권형 AI 에이전트: 돌이킬 수 없는 통제력 상실",
+          "title": "주권형 AI 에이전트 보고서",
           "date": "2026-11-03",
           "flag": "",
           "org": "Center for a New American Security (CNAS)",
           "kind": "정책보고서"
         },
         {
-          "id": "doc-a8ad4a1d4ebc",
-          "title": "AI 코딩 에이전트는 논문만으로 생물학 AI 도구를 재구축할 수 있는가",
-          "date": "2026-10-26",
-          "flag": "",
-          "org": "AISI-UK",
+          "id": "doc-d12de8088adf",
+          "title": "에이전트 핀란드",
+          "date": "2026-10-13",
+          "flag": "🇫🇮",
+          "org": "Valtiovarainministeriö",
           "kind": "정책보고서"
         }
       ],
@@ -5240,7 +5248,7 @@
       "library_docs": [
         {
           "id": "doc-ae149a739847",
-          "title": "영국 FCA 금융 분야 agentic AI 기대사항",
+          "title": "FCA 금융 분야 에이전틱 AI 기대사항",
           "date": "2026-11-23",
           "flag": "🇬🇧",
           "org": "",
@@ -5256,19 +5264,19 @@
         },
         {
           "id": "doc-6817c1f3543c",
-          "title": "호주 에이전틱 AI 이해 및 활용 지침",
+          "title": "호주 에이전틱 AI 이해·활용 지침",
           "date": "2026-10-26",
           "flag": "🇦🇺",
           "org": "",
           "kind": "가이드라인·원칙"
         },
         {
-          "id": "doc-b5a2f2d1dd18",
-          "title": "에이전틱 AI 보안·통제 도상훈련 결과 성명",
+          "id": "doc-6ce449ad2dc3",
+          "title": "싱가포르 에이전틱 AI 코딩 어시스턴트 보안 평가 핸드북",
           "date": "2026-10-15",
           "flag": "🇸🇬",
-          "org": "싱가포르 사이버보안청(CSA)·구글",
-          "kind": "선언·성명"
+          "org": "",
+          "kind": "가이드라인·원칙"
         }
       ],
       "rel": {
@@ -5449,7 +5457,7 @@
         },
         {
           "id": "doc-540667c1993b",
-          "title": "걸프 국가 AI 안보화·전략적 자율성 보고서",
+          "title": "걸프 국가 AI 안보화와 전략적 자율성 보고서",
           "date": "2026-03-24",
           "flag": "🇰🇷",
           "org": "동아시아연구원(EAI)",
@@ -5733,18 +5741,18 @@
           "source": "arXiv"
         },
         {
-          "title": "승인이 실행이 될 때: 도구 사용 에이전트 권한 기반 워크플로 공격",
-          "orig": "When Approval Becomes Execution: Authorization-Grounded Workflow Attacks on Tool-Using Agents",
-          "summary": "OpenClaw 에이전트 보안 공격 대회 환경에서, 문서 접근 거부 후 정상 승인 토큰을 받아 authorized_by로 제출하게 유도해 보호 문서에 접근하는 공격을 재현 실험(원 설정 8/9 성공)으로 분석하고, 토큰에 맥락을 묶는 방어 방향을 제시했다.",
-          "url": "https://arxiv.org/abs/2610.23077v1",
-          "date": "2026-10-16",
-          "source": "arXiv"
-        },
-        {
           "title": "검색 전 단계: LLM 에이전트의 도구 호출 안전 판단",
           "orig": "Before Retrieval Begins: Safety and Tool-Use Decisions in LLM Agents",
           "summary": "오픈 가중치 모델 7종에서 유해 요청 후 도구 호출을 허용하는 판단을 요인 개입과 선형 방향으로 분석했고, 해악률이 74.5%이며 텍스트 거부는 허용된 유해 호출의 33.6%에만 동반됨을 확인했다.",
           "url": "https://arxiv.org/abs/2610.23071v1",
+          "date": "2026-10-16",
+          "source": "arXiv"
+        },
+        {
+          "title": "승인이 실행이 될 때: 도구 사용 에이전트 권한 기반 워크플로 공격",
+          "orig": "When Approval Becomes Execution: Authorization-Grounded Workflow Attacks on Tool-Using Agents",
+          "summary": "OpenClaw 에이전트 보안 공격 대회 환경에서, 문서 접근 거부 후 정상 승인 토큰을 받아 authorized_by로 제출하게 유도해 보호 문서에 접근하는 공격을 재현 실험(원 설정 8/9 성공)으로 분석하고, 토큰에 맥락을 묶는 방어 방향을 제시했다.",
+          "url": "https://arxiv.org/abs/2610.23077v1",
           "date": "2026-10-16",
           "source": "arXiv"
         },
@@ -5759,14 +5767,6 @@
       ],
       "library_docs": [
         {
-          "id": "doc-553637802e9f",
-          "title": "AI 에이전트의 생물학적 도구 사용 제한",
-          "date": "2026-07-20",
-          "flag": "🇺🇸",
-          "org": "RAND Corporation",
-          "kind": "정책보고서"
-        },
-        {
           "id": "doc-81ec3498c384",
           "title": "에콰도르 SCE AI 도구 사용 감사 가이드",
           "date": "2026-04-27",
@@ -5776,7 +5776,7 @@
         },
         {
           "id": "doc-138fa24af6eb",
-          "title": "미국 K-12 교실 내 AI 도구 사용 보고서",
+          "title": "K-12 교실 내 AI 도구 사용 보고서",
           "date": "2024-04-17",
           "flag": "🇺🇸",
           "org": "RAND Corporation",
@@ -5996,6 +5996,14 @@
       ],
       "library_docs": [
         {
+          "id": "doc-e19fc9c0184c",
+          "title": "다중 에이전트 시스템 위험·통제 프레임워크",
+          "date": "2026-09-08",
+          "flag": "",
+          "org": "AIGL",
+          "kind": "정책보고서"
+        },
+        {
           "id": "doc-1985e83f1327",
           "title": "호주 다중 에이전트 시스템 위험·통제 평가 보고서",
           "date": "2026-08-10",
@@ -6018,14 +6026,6 @@
           "flag": "🇧🇷",
           "org": "",
           "kind": "기타"
-        },
-        {
-          "id": "doc-28af8915e7e9",
-          "title": "체코 · 직업 면허 자동 다중 에이전트 분석",
-          "date": "2026-07-15",
-          "flag": "🇨🇿",
-          "org": "",
-          "kind": "전략·정책"
         }
       ],
       "rel": {
@@ -6400,19 +6400,19 @@
       ],
       "library_docs": [
         {
+          "id": "doc-aeb41613fa68",
+          "title": "브라질 공무원 AI 역량 강화 프로그램",
+          "date": "2026-12-04",
+          "flag": "🇧🇷",
+          "org": "",
+          "kind": "기구·제도"
+        },
+        {
           "id": "doc-af83070eb622",
-          "title": "AI 역량 구축에 관한 주제별 보고서",
+          "title": "AI 역량 구축 주제별 보고서",
           "date": "2026-11-22",
           "flag": "🇺🇳",
           "org": "AI 독립 국제과학패널(Independent International Scientific Panel on AI)",
-          "kind": "정책보고서"
-        },
-        {
-          "id": "doc-39e5b6e121a5",
-          "title": "AI R&D 관련 모델 역량은 빠르게 향상되고 있으며 측정하기는 점점 더 어려워지고 있다",
-          "date": "2026-11-20",
-          "flag": "",
-          "org": "METR",
           "kind": "정책보고서"
         },
         {
@@ -6425,7 +6425,7 @@
         },
         {
           "id": "doc-96fa25fb7f6d",
-          "title": "중견국 AI 기술 개발 역량 보고서",
+          "title": "중견국 AI 개발 역량 보고서",
           "date": "2026-09-28",
           "flag": "",
           "org": "Carnegie Endowment for International Peace (CEIP)",
@@ -6751,16 +6751,8 @@
       ],
       "library_docs": [
         {
-          "id": "doc-412eb8420c09",
-          "title": "기술 입문서: 프런티어 AI 시스템의 모니터링 가능성",
-          "date": "2026-12-02",
-          "flag": "",
-          "org": "AISI-UK",
-          "kind": "정책보고서"
-        },
-        {
           "id": "doc-f9967c3136a7",
-          "title": "제3자 프론티어 AI 평가가 중요할까?",
+          "title": "제3자 프론티어 AI 평가 보고서",
           "date": "2026-11-18",
           "flag": "",
           "org": "Harvard Kennedy School, Belfer Center for Science and International Affairs",
@@ -6768,7 +6760,7 @@
         },
         {
           "id": "doc-a64127a5473b",
-          "title": "최첨단 AI 개발사는 제3자의 위험평가 결과에 대응하는가?: 기업의 평가 대응에 관한 공개자료 분석",
+          "title": "프런티어 AI 개발사의 제3자 위험평가 대응 분석",
           "date": "2026-11-18",
           "flag": "",
           "org": "Harvard Kennedy School, Belfer Center for Science and International Affairs",
@@ -6780,6 +6772,14 @@
           "date": "2026-11-10",
           "flag": "",
           "org": "Carnegie Endowment for International Peace (CEIP)",
+          "kind": "정책보고서"
+        },
+        {
+          "id": "doc-637c0d492e61",
+          "title": "프론티어 AI 개발 기술적 모범 사례",
+          "date": "2026-10-12",
+          "flag": "🇬🇧",
+          "org": "UK AI Security Institute",
           "kind": "정책보고서"
         }
       ],
@@ -6941,7 +6941,7 @@
       "library_docs": [
         {
           "id": "doc-8135845d4a9c",
-          "title": "무한한 잠재력: 두 가지 시나리오를 통한 경제·사회적 영향 분석 – 범용인공지능(AGI) 모의훈련 사후분석 보고서",
+          "title": "무한한 잠재력 AGI 모의훈련 사후분석",
           "date": "2026-11-16",
           "flag": "",
           "org": "RAND Corporation",
@@ -6949,7 +6949,7 @@
         },
         {
           "id": "doc-ffb4fc11a99a",
-          "title": "AGI 이후 사회전 모의훈련 사후분석 보고서",
+          "title": "무한한 잠재력—사회전 모의훈련 사후분석 보고서",
           "date": "2026-10-13",
           "flag": "",
           "org": "RAND Corporation",
@@ -6965,7 +6965,7 @@
         },
         {
           "id": "doc-309081ff6c7f",
-          "title": "AGI의 순간 보고서",
+          "title": "AGI의 순간",
           "date": "2026-09-21",
           "flag": "",
           "org": "Center for a New American Security",
@@ -7319,15 +7319,23 @@
       "library_docs": [
         {
           "id": "doc-53655c6520b3",
-          "title": "「초지능 학습·평가의 사고 대비와 대응 핵심 실행 방안」",
+          "title": "초지능 학습·평가 사고 대응 핵심 실행 방안",
           "date": "2026-10-16",
           "flag": "🇺🇸",
           "org": "미국 NIST CAISSI, NSA SISC, CISA",
           "kind": "정책보고서"
         },
         {
+          "id": "doc-c674a766a4ee",
+          "title": "미국 초지능 용어 채택과 미·중 AI 위험관리 협력",
+          "date": "2026-10-07",
+          "flag": "🇰🇷",
+          "org": "국립외교원 외교안보연구소(IFANS)",
+          "kind": "정책보고서"
+        },
+        {
           "id": "doc-c29b14af03fe",
-          "title": "Meta Superintelligence Scaling 프레임워크 v2.1",
+          "title": "Meta 초지능 확장 프레임워크 v2.1",
           "date": "2026-10-01",
           "flag": "",
           "org": "Meta",
@@ -7335,19 +7343,11 @@
         },
         {
           "id": "doc-3cb6ff382d9a",
-          "title": "「백악관 초지능 협약」",
+          "title": "백악관 초지능 협약",
           "date": "2026-09-29",
           "flag": "🇺🇸",
           "org": "미국 백악관(The White House) / Google·Anthropic·Meta·OpenAI·xAI·NVIDIA 등 참여기업",
           "kind": "선언·성명"
-        },
-        {
-          "id": "doc-f8264a0e50c2",
-          "title": "미국 초지능 시대 개막 행정명령",
-          "date": "2026-09-29",
-          "flag": "🇺🇸",
-          "org": "미국 백악관( The White House) / 미국 대통령",
-          "kind": "행정규칙"
         }
       ],
       "rel": {
@@ -7576,7 +7576,7 @@
       "library_docs": [
         {
           "id": "doc-5d1ef8fcfd6d",
-          "title": "재귀적 자기개선과 자동화된 AI 연구개발",
+          "title": "재귀적 자기 개선과 자동화된 AI 연구개발",
           "date": "2026-10-12",
           "flag": "",
           "org": "RAND Corporation",
@@ -7697,7 +7697,7 @@
       "library_docs": [
         {
           "id": "doc-fd2be2a0758d",
-          "title": "중국 5대 변화를 중심으로 한 피지컬 AI 대전환과 대응",
+          "title": "피지컬 AI 대전환과 대응",
           "date": "2026-11-03",
           "flag": "🇰🇷",
           "org": "경기연구원(GRI)",
@@ -7705,26 +7705,26 @@
         },
         {
           "id": "doc-32a452ac0df7",
-          "title": "한국의 피지컬 AI 군사 적용 추진",
+          "title": "한국 피지컬 AI 군사 적용 분석",
           "date": "2026-08-26",
           "flag": "🇰🇷",
           "org": "International Institute for Strategic Studies (IISS)",
           "kind": "정책보고서"
         },
         {
-          "id": "doc-6311c3f54c4d",
-          "title": "피지컬 AI 의료 현장 적용 보고서",
-          "date": "2026-04-22",
+          "id": "doc-5f483caed2a0",
+          "title": "피지컬 AI 자율실험실 전략",
+          "date": "2026-06-30",
           "flag": "🇰🇷",
           "org": "한국보건산업진흥원(KHIDI)",
           "kind": "정책보고서"
         },
         {
-          "id": "doc-8e7f19f2516d",
-          "title": "피지컬 AI 시대와 노동시장 과제",
-          "date": "2026-03-30",
+          "id": "doc-0274d2d8609f",
+          "title": "AI 도시 구현을 위한 도시 정책 혁신 방안",
+          "date": "2026-05-04",
           "flag": "🇰🇷",
-          "org": "한국노동사회연구소(KLSI)",
+          "org": "국토연구원(KRIHS)",
           "kind": "정책보고서"
         }
       ],
@@ -7914,35 +7914,35 @@
       ],
       "library_docs": [
         {
-          "id": "doc-2419ed1588a6",
-          "title": "인도네시아 · 위험관리 Assistant",
-          "date": "2026-12-04",
-          "flag": "🇮🇩",
+          "id": "doc-631a9616736b",
+          "title": "AI 시대 디지털 소비시장 위험과 대응",
+          "date": "2026-12-01",
+          "flag": "🇰🇷",
+          "org": "한국지능정보사회진흥원(NIA)",
+          "kind": "정책보고서"
+        },
+        {
+          "id": "doc-b78c6fe85a65",
+          "title": "영국 금융권 사이버 리스크·복원력 관리 협의문서",
+          "date": "2026-11-19",
+          "flag": "🇬🇧",
           "org": "",
-          "kind": "전략·정책"
+          "kind": "가이드라인·원칙"
         },
         {
           "id": "doc-a64127a5473b",
-          "title": "최첨단 AI 개발사는 제3자의 위험평가 결과에 대응하는가?: 기업의 평가 대응에 관한 공개자료 분석",
+          "title": "프런티어 AI 개발사의 제3자 위험평가 대응 분석",
           "date": "2026-11-18",
           "flag": "",
           "org": "Harvard Kennedy School, Belfer Center for Science and International Affairs",
           "kind": "정책보고서"
         },
         {
-          "id": "doc-8c27d3e753c2",
-          "title": "호주 APRA 시스템 리스크 전망(2026년 11월)",
-          "date": "2026-11-13",
-          "flag": "🇦🇺",
-          "org": "",
-          "kind": "정책보고서"
-        },
-        {
-          "id": "doc-63fcb52fc97e",
-          "title": "Anthropic 증권신고서 2차 정정본(S-1/A) 위험 요인",
-          "date": "2026-11-10",
+          "id": "doc-ec2e015395f1",
+          "title": "독일어권 언론의 AI 사고·위험 분석",
+          "date": "2026-11-17",
           "flag": "",
-          "org": "Anthropic",
+          "org": "Organisation for Economic Co-operation and Development (OECD)",
           "kind": "정책보고서"
         }
       ],
@@ -8121,20 +8121,12 @@
       ],
       "library_docs": [
         {
-          "id": "doc-63fcb52fc97e",
-          "title": "Anthropic 증권신고서 2차 정정본(S-1/A) 위험 요인",
-          "date": "2026-11-10",
-          "flag": "",
-          "org": "Anthropic",
-          "kind": "정책보고서"
-        },
-        {
           "id": "doc-a0c958bcae39",
-          "title": "Anthropic 증권신고서 1차 정정본(S-1/A) 위험 요인",
+          "title": "Anthropic S-1/A 위험 요인",
           "date": "2026-11-02",
           "flag": "",
           "org": "Anthropic",
-          "kind": "정책보고서"
+          "kind": "기타"
         },
         {
           "id": "doc-dcab5de6b618",
@@ -8336,6 +8328,14 @@
           "kind": "정책보고서"
         },
         {
+          "id": "doc-8238be99bd45",
+          "title": "온라인 피해와 젠더화된 현실 보고서",
+          "date": "2026-11-24",
+          "flag": "",
+          "org": "Centre for International Governance Innovation (CIGI)",
+          "kind": "정책보고서"
+        },
+        {
           "id": "doc-ffec82b32d86",
           "title": "의료 AI 책임 있는 확산 마드리드 회의 보고서",
           "date": "2026-10-07",
@@ -8344,19 +8344,11 @@
           "kind": "정책보고서"
         },
         {
-          "id": "doc-87572eb92e5f",
-          "title": "AI 기반 북핵 사후관리 발전방향 : 낙진 피해 최소화를 중심으로",
-          "date": "2026-06-15",
+          "id": "doc-3f0a2f8a56f7",
+          "title": "인공지능·데이터 기반 행정 활성화법 시행 보고서",
+          "date": "2026-08-20",
           "flag": "🇰🇷",
-          "org": "한국국방연구원",
-          "kind": "정책보고서"
-        },
-        {
-          "id": "doc-72427efc2142",
-          "title": "AI 재앙적 피해 완화 보고서",
-          "date": "2026-03-25",
-          "flag": "🇺🇸",
-          "org": "RAND Corporation",
+          "org": "국회입법조사처",
           "kind": "정책보고서"
         }
       ],
@@ -8515,7 +8507,7 @@
       "library_docs": [
         {
           "id": "doc-1069cbad4b62",
-          "title": "네덜란드의 외국발 정보 위협 대응을 위한 제도적 접근을 향하여",
+          "title": "네덜란드 외국발 정보 위협 대응 제도적 접근 보고서",
           "date": "2026-11-23",
           "flag": "",
           "org": "Organisation for Economic Co-operation and Development (OECD)",
@@ -8539,7 +8531,7 @@
         },
         {
           "id": "doc-f289e50c31f1",
-          "title": "AI 위협론 대응과 기업 간 협력 보고서",
+          "title": "AI 위협론 대응 보고서",
           "date": "2026-10-09",
           "flag": "🇯🇵",
           "org": "大和総研",
@@ -9155,14 +9147,6 @@
         }
       ],
       "library_docs": [
-        {
-          "id": "doc-6391b71820b7",
-          "title": "선거 과정의 시스템적 위험 완화에 관한 초대형 온라인 플랫폼 및 초대형 온라인 검색엔진 제공자를 위한 위원회 지침: 대상 한정 협의용 초안",
-          "date": "2026-11-10",
-          "flag": "🇪🇺",
-          "org": "European Commission",
-          "kind": "정책보고서"
-        },
         {
           "id": "doc-779592131b95",
           "title": "EU 범용 AI 실천 강령 보고서",
@@ -9858,7 +9842,7 @@
       "library_docs": [
         {
           "id": "doc-a64127a5473b",
-          "title": "최첨단 AI 개발사는 제3자의 위험평가 결과에 대응하는가?: 기업의 평가 대응에 관한 공개자료 분석",
+          "title": "프런티어 AI 개발사의 제3자 위험평가 대응 분석",
           "date": "2026-11-18",
           "flag": "",
           "org": "Harvard Kennedy School, Belfer Center for Science and International Affairs",
@@ -9866,9 +9850,9 @@
         },
         {
           "id": "doc-a3ef2310c32d",
-          "title": "2026 NCSC AI Cyber 안보 Risk 평가: 공공부문 Deployment",
+          "title": "아일랜드 NCSC 공공부문 AI 사이버보안 위험 평가",
           "date": "2026-08-31",
-          "flag": "",
+          "flag": "🇮🇪",
           "org": "AIGL",
           "kind": "정책보고서"
         },
@@ -9881,12 +9865,12 @@
           "kind": "법안"
         },
         {
-          "id": "doc-1b27c3981a3c",
-          "title": "미국 HR 7058 외국 적대세력 AI 위험평가·외교 법안",
-          "date": "2026-01-14",
-          "flag": "🇺🇸",
-          "org": "United States Congress",
-          "kind": "법안"
+          "id": "doc-b6c94f84c512",
+          "title": "AI 기반 금융 안정성 위험 평가 연구",
+          "date": "2026-07-29",
+          "flag": "🇪🇺",
+          "org": "European Central Bank",
+          "kind": "정책보고서"
         }
       ],
       "rel": {
@@ -10214,16 +10198,8 @@
       ],
       "library_docs": [
         {
-          "id": "doc-2419ed1588a6",
-          "title": "인도네시아 · 위험관리 Assistant",
-          "date": "2026-12-04",
-          "flag": "🇮🇩",
-          "org": "",
-          "kind": "전략·정책"
-        },
-        {
           "id": "doc-c674a766a4ee",
-          "title": "미국의 ‘Super Intelligence’ 채택과 미·중 AI 위험관리 협력",
+          "title": "미국 초지능 용어 채택과 미·중 AI 위험관리 협력",
           "date": "2026-10-07",
           "flag": "🇰🇷",
           "org": "국립외교원 외교안보연구소(IFANS)",
@@ -10231,7 +10207,7 @@
         },
         {
           "id": "doc-e33d83f6b76c",
-          "title": "Z.ai · Concordia AI Frontier Open-Weight AI 위험관리 프레임워크",
+          "title": "프론티어 오픈웨이트 AI 위험관리 프레임워크",
           "date": "2026-09-21",
           "flag": "",
           "org": "Z.ai (Zhipu AI) · Concordia AI",
@@ -10239,11 +10215,19 @@
         },
         {
           "id": "doc-3dea071511d2",
-          "title": "2035년까지의 복합 위험과 새로운 위험 관리 체계",
+          "title": "2035년 리스크 관리 전망",
           "date": "2026-09-18",
           "flag": "",
           "org": "World Economic Forum (WEF)",
           "kind": "정책보고서"
+        },
+        {
+          "id": "doc-d17c1827d138",
+          "title": "영국 AI 위험관리 툴킷",
+          "date": "2026-09-08",
+          "flag": "🇬🇧",
+          "org": "영국 과학혁신기술부(Department for Science, Innovation & Technology, DSIT)",
+          "kind": "가이드라인·원칙"
         }
       ],
       "rel": {
@@ -10515,18 +10499,18 @@
       "library_docs": [
         {
           "id": "doc-f37ecb4fca80",
-          "title": "안보기관의 AI 편향 완화: 포용적 안보 부문 거버넌스를 위한 실무 도구",
+          "title": "안보기관 AI 편향 완화 보고서",
           "date": "2026-11-19",
           "flag": "",
           "org": "Geneva Centre for Security Sector Governance (DCAF)",
           "kind": "정책보고서"
         },
         {
-          "id": "doc-6391b71820b7",
-          "title": "선거 과정의 시스템적 위험 완화에 관한 초대형 온라인 플랫폼 및 초대형 온라인 검색엔진 제공자를 위한 위원회 지침: 대상 한정 협의용 초안",
-          "date": "2026-11-10",
-          "flag": "🇪🇺",
-          "org": "European Commission",
+          "id": "doc-8c004aced2ab",
+          "title": "한국 클라우드 규제 개혁과 사이버 안보: 금융 부문 망분리 완화 모델의 시사점",
+          "date": "2026-07-14",
+          "flag": "🇰🇷",
+          "org": "The National Bureau of Asian Research (NBR)",
           "kind": "정책보고서"
         },
         {
@@ -11080,7 +11064,7 @@
       "library_docs": [
         {
           "id": "doc-a8f1404b5804",
-          "title": "Toward Risk Thresholds AI-Enabled Cyber Threats",
+          "title": "AI 기반 사이버 위협 위험 임계치 연구",
           "date": "2026-03-20",
           "flag": "",
           "org": "AIGL",
@@ -11517,7 +11501,7 @@
       "library_docs": [
         {
           "id": "doc-47aba31426ef",
-          "title": "OECD AI 책임성 향상 보고서",
+          "title": "AI 책임성 향상 보고서",
           "date": "2023-02-23",
           "flag": "",
           "org": "OECD",
@@ -12602,12 +12586,12 @@
       ],
       "library_docs": [
         {
-          "id": "doc-faf4e9d70bc8",
-          "title": "캘리포니아 AB 489 (의료 직역: 기만적 명칭·약어: 인공지능 2025)",
-          "date": "2025-10-11",
-          "flag": "🇺🇸",
-          "org": "",
-          "kind": "법"
+          "id": "doc-f3be7e5c32ad",
+          "title": "AI 에이전트의 거짓말·속임수·협력 분석",
+          "date": "2026-09-11",
+          "flag": "",
+          "org": "요슈아 벤지오",
+          "kind": "기타"
         },
         {
           "id": "doc-26fb9fcfa6d5",
@@ -12627,7 +12611,7 @@
         },
         {
           "id": "doc-a41d828b2873",
-          "title": "미국 상원법안 S 1213 기만적 AI로부터 선거 보호법",
+          "title": "미국 S 1213 기만적 AI로부터 선거 보호법",
           "date": "2025-03-31",
           "flag": "🇺🇸",
           "org": "United States Congress",
@@ -13737,6 +13721,14 @@
       },
       "research": [
         {
+          "title": "LLM 아첨 현상의 주제별 분해: 앎인가 순응인가",
+          "orig": "Knowing or Deferring? Decomposing Subject-Level Sycophancy in LLMs",
+          "summary": "MMLU 57개 주제와 오픈웨이트 모델 8종에서 옵션 로짓으로 확신 마진과 사용자 압력을 측정해 정답 포기형 아첨을 '모름'과 '순응' 두 경로로 분해하고, 아첨을 주제·경로별로 평가해야 한다고 제안한다.",
+          "url": "https://arxiv.org/abs/2612.13486v1",
+          "date": "2026-12-08",
+          "source": "arXiv"
+        },
+        {
           "title": "환자 믿음에 영합하는 의료 진단 아첨 평가",
           "orig": "The Patient Is Always Right? Evaluating Sycophancy in Medical Diagnosis with Graded Patient Beliefs",
           "summary": "AI 모델 9종에 환자가 틀린 병명을 믿는 상황을 단계별로 제시해 평균 23.2%가 환자 믿음을 따라가며, 희귀질환 주장 페르소나에서는 43.0%까지 오르고 의료 파인튜닝과 모델 규모가 클수록 덜 흔들림을 보였다.",
@@ -13759,14 +13751,6 @@
           "url": "https://arxiv.org/abs/2609.35544v1",
           "date": "2026-09-28",
           "source": "arXiv"
-        },
-        {
-          "title": "AXIOM-1: 아첨·양보적 표류 차단 외부 거버넌스",
-          "orig": "AXIOM-1 (A1M): A Sovereign External Governance Framework for Eliminating Sycophancy and Concessive Drift in Stochastic Language Models",
-          "summary": "모델 가중치를 바꾸지 않고 출력을 외부에서 실시간 검증하는 틀(AXIOM-1)을 제안하고, 다중턴·프롬프트 교란에서 아첨과 양보적 편향이 줄었다고 보고한 개인 연구이다.",
-          "url": "https://doi.org/10.33774/coe-2026-zzvhx",
-          "date": "2026-09-04",
-          "source": "OpenAlex"
         }
       ],
       "library_docs": [],
@@ -14030,7 +14014,7 @@
       "library_docs": [
         {
           "id": "doc-07f70f9c46af",
-          "title": "영국 선거 환상 보고서",
+          "title": "영국 선거와 AI 챗봇 보고서",
           "date": "2026-05-20",
           "flag": "🇬🇧",
           "org": "Demos",
@@ -14503,7 +14487,7 @@
       "library_docs": [
         {
           "id": "doc-8d1ae9576ad4",
-          "title": "주권형 AI 에이전트: 돌이킬 수 없는 통제력 상실",
+          "title": "주권형 AI 에이전트 보고서",
           "date": "2026-11-03",
           "flag": "",
           "org": "Center for a New American Security (CNAS)",
@@ -14734,11 +14718,11 @@
         },
         {
           "id": "doc-8837fac1a799",
-          "title": "Technical Safeguards Against Extreme Misuse AI: Current Landscape · Future Directions",
+          "title": "AI 극단적 오용 대응 기술적 안전장치 보고서",
           "date": "2026-09-08",
           "flag": "",
           "org": "AIGL",
-          "kind": "기타"
+          "kind": "정책보고서"
         }
       ],
       "rel": {
@@ -15173,7 +15157,7 @@
         },
         {
           "id": "doc-e695d88f1ac0",
-          "title": "미국 상원법안 S 2381 방지 Recurring Online Abuse Children Through Intentional Vetting 인공지능 Data 법 2025",
+          "title": "미국 S 2381 AI 학습 데이터 아동 성착취물 방지법안",
           "date": "2025-07-22",
           "flag": "🇺🇸",
           "org": "United States Congress",
@@ -15181,7 +15165,7 @@
         },
         {
           "id": "doc-563d598198ad",
-          "title": "생성형 AI 시대 친밀한 이미지 학대 대응 도구 평가",
+          "title": "생성형 AI 시대 친밀한 이미지 학대 대응 도구 평가 보고서",
           "date": "2025-07-21",
           "flag": "",
           "org": "Humane Intelligence : Department for Science, Innovation & Technology",
@@ -15747,7 +15731,7 @@
       "library_docs": [
         {
           "id": "doc-7afcd76a997c",
-          "title": "첨단 AI 모델의 사이버 공격 활용 가능성 조사",
+          "title": "RAND 첨단 AI 사이버 공격 인간 역량 강화 연구",
           "date": "2026-05-28",
           "flag": "",
           "org": "RAND Corporation",
@@ -16039,6 +16023,14 @@
       },
       "research": [
         {
+          "title": "AI 에이전트의 설득·협상 측정: 결과 기반 과정 평가",
+          "orig": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+          "summary": "협상·기부 설득 대화에서 이론 기반 루브릭과 LLM 판정자의 점수가 최종 결정을 얼마나 예측하는지로 판정자를 검증했고, 일반 NLG 품질 루브릭보다 예측 오차를 크게 줄였다(협상 마지막 사분기 39.3%, 설득 27.0%).",
+          "url": "https://arxiv.org/abs/2612.13673v1",
+          "date": "2026-12-08",
+          "source": "arXiv"
+        },
+        {
           "title": "정렬 학습 방식과 모델별 AI 설득력 차이",
           "orig": "AI Alignment Training Paradigms and Cross-Model Differences in AI Persuasive Behavior",
           "summary": "LLM 설득력 실증 연구를 문헌 검토하고 RLHF와 헌법 AI의 학습 메커니즘을 비교했으며, 기존 교차 모델 설득 벤치마크에서 헌법 AI 모델의 설득력이 가장 높아 정렬 방식이 설득 위험을 줄이는 지표가 될 수 없다고 제시한다.",
@@ -16060,14 +16052,6 @@
           "summary": "사회적 영향 요인 18개를 MCTS로 최적화하는 다중턴 탈옥 평가 프레임워크 BLUEPRINT를 제안해, 프론티어 모델 6종에서 평균 2.46회 질의로 거의 최대치의 공격 성공률을 얻었고, 요청을 구체적·실행 가능하게 만드는 것이 가장 효과적임을 확인했다.",
           "url": "https://arxiv.org/abs/2609.02414v1",
           "date": "2026-09-02",
-          "source": "arXiv"
-        },
-        {
-          "title": "대화 없이 믿음을 유도하는 LLM의 마음이론 평가",
-          "orig": "Theory of Mind and Persuasion Beyond Conversation: Assessing the Capacity of LLMs to Induce Belief States via Planning and Action",
-          "summary": "ExploreToM을 확장한 NCP-ExploreToM으로 LLM 에이전트가 대화 설득 없이 행동만으로 타인의 믿음 상태를 유도하는 능력을 최신 모델 6종과 사람 참가자에게 600개 과제로 평가했고, GPT-5만 사람을 앞섰으며 모든 모델이 거짓 믿음보다 참 믿음 유도에서 성적이 좋았다.",
-          "url": "https://arxiv.org/abs/2606.31916v1",
-          "date": "2026-06-30",
           "source": "arXiv"
         }
       ],
@@ -16352,7 +16336,7 @@
       "library_docs": [
         {
           "id": "doc-d6528deaa21f",
-          "title": "통제를 벗어난 AI 에이전트: 캐나다는 자율적 해킹에 대해 개발자에게 어떻게 책임을 물을 수 있는가",
+          "title": "캐나다 자율적 해킹 개발자 책임 보고서",
           "date": "2026-12-04",
           "flag": "🇨🇦",
           "org": "Centre for International Governance Innovation (CIGI)",
@@ -16360,7 +16344,7 @@
         },
         {
           "id": "doc-ebeeb88deb33",
-          "title": "AI와 사이버보안: 기술은 사이버 공격을 증폭시키고 사이버 방어를 강화할 수 있다",
+          "title": "GAO AI와 사이버보안 보고서",
           "date": "2026-11-20",
           "flag": "🇺🇸",
           "org": "U.S. Government Accountability Office (GAO)",
@@ -16368,7 +16352,7 @@
         },
         {
           "id": "doc-7bf04e3894dd",
-          "title": "AI 도구 활용 국가배후 해킹조직(APT) 활동의 안보적 영향 분석",
+          "title": "북한 APT의 AI 활용과 안보 영향 분석",
           "date": "2026-11-16",
           "flag": "🇰🇷",
           "org": "국가안보전략연구원",
@@ -16531,7 +16515,7 @@
         },
         {
           "id": "doc-578b33f4f680",
-          "title": "미토스(Mythos) 쇼크의 쟁점과 시사점 : AI 기반 사이버 위협의 진화와 기술통제",
+          "title": "미토스 쇼크의 쟁점과 시사점",
           "date": "2026-07-23",
           "flag": "",
           "org": "세종연구소",
@@ -16539,7 +16523,7 @@
         },
         {
           "id": "doc-a8f1404b5804",
-          "title": "Toward Risk Thresholds AI-Enabled Cyber Threats",
+          "title": "AI 기반 사이버 위협 위험 임계치 연구",
           "date": "2026-03-20",
           "flag": "",
           "org": "AIGL",
@@ -16547,7 +16531,7 @@
         },
         {
           "id": "doc-13d711248549",
-          "title": "AI 일상화 시대의 사이버 위협과 AI 사이버보안 확립 방안",
+          "title": "AI 일상화 시대 사이버 위협·보안 보고서",
           "date": "2024-12-31",
           "flag": "🇰🇷",
           "org": "과학기술정보통신부",
@@ -16677,18 +16661,18 @@
       },
       "research": [
         {
-          "title": "AI 취약점 악용: 딥페이크의 보안·프라이버시 위협",
-          "orig": "Exploiting AI Vulnerabilities: The Deepfake Threat to Cybersecurity, Privacy, and Trust",
-          "summary": "딥페이크를 비롯한 적대적 공격·데이터 오염·모델 역전 등 AI 취약점과 포렌식·적대적 학습 같은 탐지·완화 기법, GDPR 등 법적 쟁점을 개관한다.",
-          "url": "https://doi.org/10.1201/9781003630579-5",
-          "date": "2026-11-23",
-          "source": "CRC Press eBooks"
-        },
-        {
           "title": "안전 정렬 제거가 LLM 사이버보안 성능을 높이는가",
           "orig": "Alignment vs. Capability: Does Safety Removal Improve Cybersecurity Performance in LLMs?",
           "summary": "Qwen3-4B 정렬 모델과 abliteration으로 안전장치를 제거한 변형 모델을 사이버보안 과제 네 가지로 비교한 결과, 방어 과제 성능은 향상되지 않았고 심각도 3·4 유해 프롬프트에서는 거부율이 100%에서 0%로 무너졌다.",
           "url": "https://doi.org/10.1201/9781042054305-3",
+          "date": "2026-11-23",
+          "source": "CRC Press eBooks"
+        },
+        {
+          "title": "AI 취약점 악용: 딥페이크의 보안·프라이버시 위협",
+          "orig": "Exploiting AI Vulnerabilities: The Deepfake Threat to Cybersecurity, Privacy, and Trust",
+          "summary": "딥페이크를 비롯한 적대적 공격·데이터 오염·모델 역전 등 AI 취약점과 포렌식·적대적 학습 같은 탐지·완화 기법, GDPR 등 법적 쟁점을 개관한다.",
+          "url": "https://doi.org/10.1201/9781003630579-5",
           "date": "2026-11-23",
           "source": "CRC Press eBooks"
         },
@@ -16712,7 +16696,7 @@
       "library_docs": [
         {
           "id": "doc-ebeeb88deb33",
-          "title": "AI와 사이버보안: 기술은 사이버 공격을 증폭시키고 사이버 방어를 강화할 수 있다",
+          "title": "GAO AI와 사이버보안 보고서",
           "date": "2026-11-20",
           "flag": "🇺🇸",
           "org": "U.S. Government Accountability Office (GAO)",
@@ -16728,7 +16712,7 @@
         },
         {
           "id": "doc-a81a26ecce56",
-          "title": "「AI와 사이버보안에 관한 과학계 공개서한」",
+          "title": "AI·사이버보안 과학계 공개서한",
           "date": "2026-10-13",
           "flag": "",
           "org": "과학자 406명 (벤지오·힌턴·러셀 등)",
@@ -16984,7 +16968,7 @@
       "library_docs": [
         {
           "id": "doc-b40712654464",
-          "title": "생성형 AI 취약점 식별·특성화 접근법",
+          "title": "AI 취약점 식별·특성화 보고서",
           "date": "2026-07-30",
           "flag": "",
           "org": "RAND Corporation",
@@ -17880,19 +17864,19 @@
       },
       "research": [
         {
+          "title": "Cloak: 오디오 언어모델 방어를 뚫는 음향 탈옥",
+          "orig": "Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models",
+          "summary": "최적화 기반 음향 탈옥이 추론 시점 방어에서는 효과가 크게 떨어짐을 보이고, 은닉 표현을 순응 영역으로 유도하는 Cloak을 제안해 세 LALM에서 방어 후 평균 공격 성공률을 11.4~42.2%p 높였다.",
+          "url": "https://arxiv.org/abs/2612.10316",
+          "date": "2026-12-07",
+          "source": "arXiv"
+        },
+        {
           "title": "무지도 자동 탈옥: 전략 없는 공격자",
           "orig": "Unguided Automatic Jailbreaking",
           "summary": "전략이나 상호작용 구조를 지정하지 않고 소형 무검열 오픈웨이트 모델만으로 탈옥을 수행하는 TabulaRasa가 기존 최신 기법과 같거나 더 높은 성공률을 보였고, 전략을 주면 오히려 적응이 방해된다는 점을 확인했다.",
           "url": "https://arxiv.org/abs/2612.11264v1",
           "date": "2026-12-07",
-          "source": "arXiv"
-        },
-        {
-          "title": "CouncilAttack: 위원회 방식 다중턴 탈옥 레드팀",
-          "orig": "CouncilAttack: Red Teaming LLMs with a Deliberative Council over Fabricated Multi-Turn Dialogues",
-          "summary": "여러 공격자 LLM이 조작된 다중턴 대화를 생성·상호비평·순위 집계해 대상 모델을 공격하는 자동 레드팀 틀을 제안하고, HarmBench에서 오픈 모델 4종에 최대 96~100%의 공격 성공률, 폐쇄형 모델 7종으로의 전이를 보였다.",
-          "url": "https://arxiv.org/abs/2612.07401v1",
-          "date": "2026-12-04",
           "source": "arXiv"
         },
         {
@@ -17904,12 +17888,12 @@
           "source": "arXiv"
         },
         {
-          "title": "탈옥 탐지를 위한 다중 생성 샘플링 실증 연구",
-          "orig": "An Empirical Study of Multi-generation Sampling for Jailbreak Detection in Large Language Models",
-          "summary": "JailbreakBench에서 소형 오픈웨이트 모델 4종을 대상으로 샘플링 횟수를 k=1~5로 늘려 탈옥 취약성 추정치 변화를 분석한 결과, 반복 샘플링이 단일 응답 평가가 놓친 유해 출력을 드러내고 이득은 k=3까지 가장 컸다.",
-          "url": "https://doi.org/10.1007/s42979-026-05492-6",
-          "date": "2026-12-02",
-          "source": "SN Computer Science"
+          "title": "CouncilAttack: 위원회 방식 다중턴 탈옥 레드팀",
+          "orig": "CouncilAttack: Red Teaming LLMs with a Deliberative Council over Fabricated Multi-Turn Dialogues",
+          "summary": "여러 공격자 LLM이 조작된 다중턴 대화를 생성·상호비평·순위 집계해 대상 모델을 공격하는 자동 레드팀 틀을 제안하고, HarmBench에서 오픈 모델 4종에 최대 96~100%의 공격 성공률, 폐쇄형 모델 7종으로의 전이를 보였다.",
+          "url": "https://arxiv.org/abs/2612.07401v1",
+          "date": "2026-12-04",
+          "source": "arXiv"
         }
       ],
       "library_docs": [],
@@ -18357,7 +18341,7 @@
         },
         {
           "id": "doc-1248af35ed60",
-          "title": "공급망 AI 운영 의존도·보험 위험 보고서",
+          "title": "공급망 AI 운영 의존도와 보험 위험 보고서",
           "date": "2026-09-02",
           "flag": "",
           "org": "RAND Corporation",
@@ -18365,7 +18349,7 @@
         },
         {
           "id": "doc-b88119565f91",
-          "title": "AI 에너지 공급망 취약성 평가 보고서",
+          "title": "AI 에너지 공급망 취약성 평가",
           "date": "2026-06-25",
           "flag": "",
           "org": "RAND Corporation",
@@ -18373,7 +18357,7 @@
         },
         {
           "id": "doc-9cb2543e1c0e",
-          "title": "AI 데이터센터 관세 영향 보고서",
+          "title": "관세와 AI 데이터센터 구축 보고서",
           "date": "2026-05-14",
           "flag": "🇺🇸",
           "org": "Center for Strategic and International Studies (CSIS)",
@@ -18496,7 +18480,7 @@
       "library_docs": [
         {
           "id": "doc-3dc58bfb2eef",
-          "title": "펜타곤–앤트로픽 자율무기체계 갈등 보고서",
+          "title": "펜타곤–앤트로픽 간 자율무기체계 갈등: 미 의회의 주요 쟁점 (2026. 10. 5. 업데이트)",
           "date": "2026-10-05",
           "flag": "🇺🇸",
           "org": "Congressional Research Service (CRS)",
@@ -18680,23 +18664,23 @@
         },
         {
           "id": "doc-e66d446d6666",
-          "title": "중국 국내 안보기구의 미래: 지능화와 인공지능 기반 치안활동의 부상",
+          "title": "중국 국내 안보기구의 미래",
           "date": "2026-11-30",
           "flag": "🇨🇳",
           "org": "RAND Corporation",
           "kind": "정책보고서"
         },
         {
-          "id": "doc-0c50f9b1e588",
-          "title": "군사 AI의 성별 관점과 여성·평화·안보 의제: 국제인도법 준수에 대한 시사점",
-          "date": "2026-11-26",
-          "flag": "🇮🇳",
-          "org": "Geneva Centre for Security Sector Governance (DCAF)",
+          "id": "doc-ebeeb88deb33",
+          "title": "GAO AI와 사이버보안 보고서",
+          "date": "2026-11-20",
+          "flag": "🇺🇸",
+          "org": "U.S. Government Accountability Office (GAO)",
           "kind": "정책보고서"
         },
         {
           "id": "doc-f37ecb4fca80",
-          "title": "안보기관의 AI 편향 완화: 포용적 안보 부문 거버넌스를 위한 실무 도구",
+          "title": "안보기관 AI 편향 완화 보고서",
           "date": "2026-11-19",
           "flag": "",
           "org": "Geneva Centre for Security Sector Governance (DCAF)",
@@ -19107,7 +19091,7 @@
       "library_docs": [
         {
           "id": "doc-f37ecb4fca80",
-          "title": "안보기관의 AI 편향 완화: 포용적 안보 부문 거버넌스를 위한 실무 도구",
+          "title": "안보기관 AI 편향 완화 보고서",
           "date": "2026-11-19",
           "flag": "",
           "org": "Geneva Centre for Security Sector Governance (DCAF)",
@@ -20211,7 +20195,7 @@
         },
         {
           "id": "doc-3a343d6a7a30",
-          "title": "온라인 광고 AI 생성물 고지·표시 훼손 금지 법안 입법영향분석",
+          "title": "의안번호 2213740 온라인 광고 AI 생성물 표시 의무 입법영향분석",
           "date": "2025-12-31",
           "flag": "🇰🇷",
           "org": "국회입법조사처",
@@ -20705,7 +20689,7 @@
       "library_docs": [
         {
           "id": "doc-d4f7f2c7c5fc",
-          "title": "영국의 외국발 허위정보 대응: 신설 국가정보방어센터의 역할과 한계",
+          "title": "영국 외국발 허위정보 대응과 NCID",
           "date": "2026-12-01",
           "flag": "🇬🇧",
           "org": "Chatham House",
@@ -20713,7 +20697,7 @@
         },
         {
           "id": "doc-7967560a3e37",
-          "title": "생성형 AI 시대 허위정보 대응 보고서",
+          "title": "생성형 AI 시대 세계 허위정보 대응 보고서",
           "date": "2026-08-04",
           "flag": "🇰🇷",
           "org": "한국언론진흥재단",
@@ -20721,7 +20705,7 @@
         },
         {
           "id": "doc-1ca0a53a53d0",
-          "title": "러시아 허위정보 진화 보고서",
+          "title": "트롤에서 생성형 AI까지: 러시아 허위정보의 진화",
           "date": "2026-02-25",
           "flag": "🇷🇺",
           "org": "Centre for International Governance Innovation (CIGI)",
@@ -20906,7 +20890,7 @@
       "library_docs": [
         {
           "id": "doc-f2a63f19584f",
-          "title": "생성형 AI 허위정보·신뢰·뉴스 소비 연구",
+          "title": "생성형 AI 허위정보·신뢰·뉴스 소비 현장실험",
           "date": "2025-08",
           "flag": "",
           "org": "National Bureau of Economic Research (NBER)",
@@ -21154,8 +21138,16 @@
       ],
       "library_docs": [
         {
+          "id": "doc-e695d88f1ac0",
+          "title": "미국 S 2381 AI 학습 데이터 아동 성착취물 방지법안",
+          "date": "2025-07-22",
+          "flag": "🇺🇸",
+          "org": "United States Congress",
+          "kind": "법안"
+        },
+        {
           "id": "doc-a37cfa2302fa",
-          "title": "IWF AI 아동 성적 학대 자료 환경 보고서",
+          "title": "AI 아동 성적 학대 자료 환경에는 어떤 변화가 있었는가?",
           "date": "2024-07-21",
           "flag": "",
           "org": "Internet Watch Foundation (IWF)",
@@ -21324,7 +21316,7 @@
         },
         {
           "id": "doc-86376f3c64e8",
-          "title": "중국 군사 AI 희망 목록(C5ISRT)",
+          "title": "중국 군사 AI 희망 목록",
           "date": "2026-02-01",
           "flag": "🇨🇳",
           "org": "Center for Security and Emerging Technology",
@@ -21332,7 +21324,7 @@
         },
         {
           "id": "doc-03ee5678985c",
-          "title": "사업장 AI 감시 제한법",
+          "title": "캘리포니아 사업장 AI 감시 제한법(AB 1331)",
           "date": "2025-09-13",
           "flag": "🇺🇸",
           "org": "",
@@ -21890,6 +21882,14 @@
       ],
       "library_docs": [
         {
+          "id": "doc-8fcd408e04c8",
+          "title": "호주 TGA 디지털 정신건강 도구 제외 검토",
+          "date": "2026-10-19",
+          "flag": "🇦🇺",
+          "org": "",
+          "kind": "정책보고서"
+        },
+        {
           "id": "doc-3fbd38627c40",
           "title": "정신건강 목적 생성형 AI 이용 가이드라인",
           "date": "2026-10-12",
@@ -21911,14 +21911,6 @@
           "date": "2025-01-03",
           "flag": "🇺🇸",
           "org": "United States Congress",
-          "kind": "법안"
-        },
-        {
-          "id": "doc-2b201a8273df",
-          "title": "법 regulating use 인공지능 (AI) providing mental health services.",
-          "date": "2023-06-29",
-          "flag": "🇺🇸",
-          "org": "",
           "kind": "법안"
         }
       ],
@@ -22518,35 +22510,35 @@
       ],
       "library_docs": [
         {
-          "id": "doc-9ceb26596ae5",
-          "title": "사고 조사 연습에서 얻은 시사점",
-          "date": "2026-12-01",
+          "id": "doc-ec2e015395f1",
+          "title": "독일어권 언론의 AI 사고·위험 분석",
+          "date": "2026-11-17",
           "flag": "",
-          "org": "METR",
+          "org": "Organisation for Economic Co-operation and Development (OECD)",
           "kind": "정책보고서"
         },
         {
           "id": "doc-c700c06225fe",
-          "title": "Anthropic 영국 AISI 사이버 시험 사고에 대한 정렬 평가",
+          "title": "Anthropic·영국 AISI 사이버 사고 정렬 평가",
           "date": "2026-10-23",
           "flag": "🇬🇧",
           "org": "Anthropic",
           "kind": "정책보고서"
         },
         {
-          "id": "doc-4afebb2f0183",
-          "title": "AISI 사고에서 드러난 정렬 실패 조사",
-          "date": "2026-10-23",
-          "flag": "",
-          "org": "AISI-UK",
+          "id": "doc-53655c6520b3",
+          "title": "초지능 학습·평가 사고 대응 핵심 실행 방안",
+          "date": "2026-10-16",
+          "flag": "🇺🇸",
+          "org": "미국 NIST CAISSI, NSA SISC, CISA",
           "kind": "정책보고서"
         },
         {
-          "id": "doc-7c67d7bef156",
-          "title": "영국 AI 보안연구소(UK AISI)의 2026년 7월 보안 사고에서 나타난 Mythos 5 행동에 대한 정렬 조사",
-          "date": "2026-10-23",
-          "flag": "🇬🇧",
-          "org": "AISI-UK",
+          "id": "doc-f663e781c9fa",
+          "title": "Anthropic 사이버보안 사고 정렬 평가",
+          "date": "2026-09-09",
+          "flag": "",
+          "org": "Anthropic",
           "kind": "정책보고서"
         }
       ],
@@ -22865,22 +22857,6 @@
           "date": "2026-11-25",
           "flag": "🇪🇺",
           "org": "Centre for Economic Policy Research (CEPR)",
-          "kind": "정책보고서"
-        },
-        {
-          "id": "doc-f22b4bd3bb12",
-          "title": "국가미래전략 Insight 120호 — AI와 가상융합 기반 재난재해 대응 방안",
-          "date": "2025-07-24",
-          "flag": "🇰🇷",
-          "org": "국회미래연구원",
-          "kind": "정책보고서"
-        },
-        {
-          "id": "doc-d35e9bc1fa25",
-          "title": "미국 GAO 자연재해 AI 모델링 보고서",
-          "date": "2023-12-14",
-          "flag": "🇺🇸",
-          "org": "U.S. Government Accountability Office",
           "kind": "정책보고서"
         }
       ],
@@ -23271,7 +23247,7 @@
       "library_docs": [
         {
           "id": "doc-1a6b30280572",
-          "title": "영국 AISI, 보안 사고 보고서 INC-2026-07-28-01",
+          "title": "영국 AISI 보안 사고 보고서 INC-2026-07-28-01",
           "date": "2026-08-04",
           "flag": "🇬🇧",
           "org": "UK AI Security Institute",
@@ -23287,7 +23263,7 @@
         },
         {
           "id": "doc-3efe938f8679",
-          "title": "연방 민간기관 AI 시험·인증·사고보고법",
+          "title": "미국 연방 민간기관 AI 시험·인증·사고보고법안",
           "date": "2025-01-03",
           "flag": "🇺🇸",
           "org": "United States Congress",
@@ -23462,7 +23438,7 @@
       "library_docs": [
         {
           "id": "doc-1a6b30280572",
-          "title": "영국 AISI, 보안 사고 보고서 INC-2026-07-28-01",
+          "title": "영국 AISI 보안 사고 보고서 INC-2026-07-28-01",
           "date": "2026-08-04",
           "flag": "🇬🇧",
           "org": "UK AI Security Institute",
@@ -24458,6 +24434,22 @@
       },
       "research": [
         {
+          "title": "KeyholeBench: 최소 권한으로 평가 인식 줄이기",
+          "orig": "KeyholeBench: Reducing Evaluation Awareness with Least Privilege",
+          "summary": "AWS 에이전트 평가에서 평가 단서를 읽는 권한을 IAM으로 막는 방식을 7개 프론티어 모델로 시험한 결과, 단서가 보일 때 69–94%였던 평가 인식 비율이 11–29%로 떨어졌고, 일부 모델은 접근 거부 자체를 단서로 삼았다.",
+          "url": "https://arxiv.org/abs/2612.13308v1",
+          "date": "2026-12-08",
+          "source": "arXiv"
+        },
+        {
+          "title": "AI 에이전트의 설득·협상 측정: 결과 기반 과정 평가",
+          "orig": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+          "summary": "협상·기부 설득 대화에서 이론 기반 루브릭과 LLM 판정자의 점수가 최종 결정을 얼마나 예측하는지로 판정자를 검증했고, 일반 NLG 품질 루브릭보다 예측 오차를 크게 줄였다(협상 마지막 사분기 39.3%, 설득 27.0%).",
+          "url": "https://arxiv.org/abs/2612.13673v1",
+          "date": "2026-12-08",
+          "source": "arXiv"
+        },
+        {
           "title": "LLM 조정·연쇄 가드레일용 Jev 평가",
           "orig": "Evaluating Jev for LLM Moderation and Cascaded Guardrails",
           "summary": "상용 판정 모델 Jev를 Llama Guard 4, Qwen3Guard와 공개 데이터로 비교하고 연쇄 구성과 지시문 분리 필드의 공격 방어 효과를 측정한 결과, Jev는 Llama Guard 4보다 약 9 F1 높았으나 Qwen3Guard strict보다는 낮았고 가짜 판정 공격에는 여전히 취약했다.",
@@ -24472,36 +24464,20 @@
           "url": "https://arxiv.org/abs/2612.06496v1",
           "date": "2026-12-03",
           "source": "arXiv"
-        },
-        {
-          "title": "루브릭 기반 벤치마크의 교란 민감도 평가",
-          "orig": "RubricRobustness: Evaluating the Sensitivity of Rubrics-Based Benchmarks to Simple Perturbations",
-          "summary": "의미 부정·무작위 삭제·무관 문장 추가 교란을 HealthBench와 WildBench에 적용해, 부정에는 점수가 크게 떨어지지만 무관 문장 추가에는 둔감하다는 평가 타당성 취약점을 보였다.",
-          "url": "https://arxiv.org/abs/2612.05184v1",
-          "date": "2026-12-03",
-          "source": "arXiv"
-        },
-        {
-          "title": "LLM 안전성 평가 벤치마크 종합 서베이",
-          "orig": "From Foundations to Frontiers: A Comprehensive Survey of Safety Evaluation Benchmarks for Large Language Models",
-          "summary": "LLM 안전성 평가 벤치마크를 기초 안전, 도메인별 안전, 멀티모달·에이전트 등 고급 설정의 세 관점에서 정리하고 데이터셋 구축·과제 설계·평가 지표의 공통 설계 원칙을 요약한 서베이.",
-          "url": "https://doi.org/10.1007/s41019-026-00364-8",
-          "date": "2026-12-02",
-          "source": "Data Science and Engineering"
         }
       ],
       "library_docs": [
         {
-          "id": "doc-c47a619e757e",
-          "title": "뉴질랜드 · Auto Text Scoring literacy writing 평가",
-          "date": "2026-12-04",
-          "flag": "🇳🇿",
-          "org": "",
-          "kind": "전략·정책"
+          "id": "doc-b7400b4abc2b",
+          "title": "북한식 생성형AI ‘지혜의 샘’ 평가와 시사점",
+          "date": "2026-11-26",
+          "flag": "🇰🇷",
+          "org": "국가안보전략연구원(INSS)",
+          "kind": "정책보고서"
         },
         {
           "id": "doc-1a81259b059f",
-          "title": "2026 유엔 전자정부 평가: 디지털정부에서 에이전틱 정부로의 전환",
+          "title": "2026 유엔 전자정부 평가",
           "date": "2026-11-19",
           "flag": "🇺🇳",
           "org": "United Nations Department of Economic and Social Affairs (UN DESA)",
@@ -24509,7 +24485,7 @@
         },
         {
           "id": "doc-3589cdb571be",
-          "title": "2026 유엔 전자정부 평가: 디지털정부에서 에이전틱 정부로의 전환",
+          "title": "2026 유엔 전자정부 평가",
           "date": "2026-11-19",
           "flag": "🇺🇳",
           "org": "United Nations Department of Economic and Social Affairs (UN DESA)",
@@ -24517,7 +24493,7 @@
         },
         {
           "id": "doc-f9967c3136a7",
-          "title": "제3자 프론티어 AI 평가가 중요할까?",
+          "title": "제3자 프론티어 AI 평가 보고서",
           "date": "2026-11-18",
           "flag": "",
           "org": "Harvard Kennedy School, Belfer Center for Science and International Affairs",
@@ -24712,11 +24688,11 @@
       "library_docs": [
         {
           "id": "doc-d935abb2a2cf",
-          "title": "Anthropic 강한 안전 평가 만들기",
+          "title": "강한 안전 평가 만들기",
           "date": "2026-11-13",
           "flag": "",
           "org": "Anthropic",
-          "kind": "정책보고서"
+          "kind": "가이드라인·원칙"
         },
         {
           "id": "doc-71781d78cbfb",
@@ -24725,14 +24701,6 @@
           "flag": "🇯🇵",
           "org": "일본AI안전연구소(Japan AI Safety Institute, AISI)",
           "kind": "가이드라인·원칙"
-        },
-        {
-          "id": "doc-4a7d78b4f011",
-          "title": "군사적 AI 안전성 평가·검증 연구",
-          "date": "2022-07-25",
-          "flag": "🇰🇷",
-          "org": "국방부",
-          "kind": "정책보고서"
         }
       ],
       "rel": {
@@ -24961,7 +24929,7 @@
         },
         {
           "id": "doc-7ff105d0fe20",
-          "title": "북한 AI 역량 평가와 안보적 함의",
+          "title": "북한 AI 역량 평가 보고서",
           "date": "2026-06-15",
           "flag": "🇰🇷",
           "org": "국가안보전략연구원(INSS)",
@@ -25615,20 +25583,20 @@
           "kind": "정책보고서"
         },
         {
-          "id": "doc-b70595257981",
-          "title": "벤치마크 데이터셋 현황 및 정부 주도 벤치마크 보고서",
-          "date": "2026-01-26",
-          "flag": "🇰🇷",
-          "org": "한국지능정보사회진흥원(NIA)",
-          "kind": "정책보고서"
-        },
-        {
           "id": "doc-8876488fed8d",
-          "title": "디지털 젠더폭력 AI 벤치마크 데이터셋 연구",
+          "title": "디지털 젠더폭력 방지 AI 벤치마크 데이터셋 연구",
           "date": "2025-12-31",
           "flag": "🇰🇷",
           "org": "한국여성정책연구원",
           "kind": "정책보고서"
+        },
+        {
+          "id": "doc-bb6c7e642fdc",
+          "title": "AI 트레이더 벤치마크",
+          "date": "2025-12-01",
+          "flag": "",
+          "org": "Cornell University",
+          "kind": "기타"
         },
         {
           "id": "doc-9ed82296423a",
@@ -25932,11 +25900,11 @@
         },
         {
           "id": "doc-9133d20bb5d0",
-          "title": "Vendor Evaluation Criteria AI Red Teaming Providers & Tooling",
+          "title": "AI 레드팀 제공업체·도구 평가 기준",
           "date": "2026-03-20",
           "flag": "",
           "org": "AIGL",
-          "kind": "기타"
+          "kind": "정책보고서"
         },
         {
           "id": "doc-c0d81d0a16ff",
@@ -26275,18 +26243,18 @@
       },
       "research": [
         {
-          "title": "공격 성공률을 넘어: 반복형 탈옥의 비용 반영 지표",
-          "orig": "Beyond Attack Success Rate: Cost-Aware Metric for Evaluating Iterative LLM Jailbreaks",
-          "summary": "피해 모델 호출 횟수에 불이익을 주는 지표 ASR_STEP을 제안하고, JailBreakBench에서 GCG·PAIR·PAP를 평가해 GCG는 7.0–8.7%p, PAIR는 3.4–12%p 하락하고 단일 단계 PAP는 변화가 없음을 확인했다.",
-          "url": "https://arxiv.org/abs/2610.26589v1",
-          "date": "2026-10-19",
-          "source": "arXiv"
-        },
-        {
           "title": "탈옥 벤치마킹의 문제: 공격 성공률 실증 연구",
           "orig": "Concerns in Benchmarking Jailbreaks: An Empirical Study of Attack Success Rates",
           "summary": "오픈웨이트 모델 3종에 대한 8가지 탈옥 공격을 평가 방식 3가지로 비교해, 키워드 매칭과 LLM 평가자 간 ASR 격차가 크고 시도 횟수·배치에 따라 공격 순위가 뒤바뀌며 반복 샘플링 시 잔존 위험이 드러남을 보였다.",
           "url": "https://arxiv.org/abs/2610.26595v1",
+          "date": "2026-10-19",
+          "source": "arXiv"
+        },
+        {
+          "title": "공격 성공률을 넘어: 반복형 탈옥의 비용 반영 지표",
+          "orig": "Beyond Attack Success Rate: Cost-Aware Metric for Evaluating Iterative LLM Jailbreaks",
+          "summary": "피해 모델 호출 횟수에 불이익을 주는 지표 ASR_STEP을 제안하고, JailBreakBench에서 GCG·PAIR·PAP를 평가해 GCG는 7.0–8.7%p, PAIR는 3.4–12%p 하락하고 단일 단계 PAP는 변화가 없음을 확인했다.",
+          "url": "https://arxiv.org/abs/2610.26589v1",
           "date": "2026-10-19",
           "source": "arXiv"
         },
@@ -26597,7 +26565,7 @@
       "library_docs": [
         {
           "id": "doc-09fce10e1da3",
-          "title": "국가안보 정보 분류·해제 기술 도입법",
+          "title": "미국 국가안보 정보 분류·해제 기술 도입법",
           "date": "2025-01-03",
           "flag": "🇺🇸",
           "org": "United States Congress",
@@ -26831,6 +26799,14 @@
       ],
       "library_docs": [
         {
+          "id": "doc-b2aa9dc65d1f",
+          "title": "주요국 감사원의 AI 전환 동향 및 시사점",
+          "date": "2026-10-26",
+          "flag": "🇰🇷",
+          "org": "감사원 감사연구원",
+          "kind": "정책보고서"
+        },
+        {
           "id": "doc-ce6b96098857",
           "title": "캘리포니아 인공지능 감사인 등록법(AB 1405)",
           "date": "2026-09-09",
@@ -26839,28 +26815,20 @@
           "kind": "법"
         },
         {
+          "id": "doc-68d32fb9336a",
+          "title": "ISO/IEC 42001 감사·통제 체크리스트",
+          "date": "2026-09-03",
+          "flag": "",
+          "org": "AIGL",
+          "kind": "가이드라인·원칙"
+        },
+        {
           "id": "doc-15755b003ffd",
-          "title": "Dual Challenge AI Audit: Automating Assurance · Governing 기술 That Does It (Part 1)",
+          "title": "감사 분야 AI의 이중 과제 보고서",
           "date": "2026-08-31",
           "flag": "",
           "org": "AIGL",
-          "kind": "기타"
-        },
-        {
-          "id": "doc-6f51cf3cda60",
-          "title": "공공 감사 분야 AI 현황 보고서",
-          "date": "2026-05-07",
-          "flag": "",
-          "org": "Organisation for Economic Co-operation and Development (OECD)",
           "kind": "정책보고서"
-        },
-        {
-          "id": "doc-81ec3498c384",
-          "title": "에콰도르 SCE AI 도구 사용 감사 가이드",
-          "date": "2026-04-27",
-          "flag": "🇪🇨",
-          "org": "",
-          "kind": "가이드라인·원칙"
         }
       ],
       "rel": {
@@ -27322,10 +27290,10 @@
           "source": "arXiv"
         },
         {
-          "title": "일탈하는 기계: 자율 오정렬의 봉쇄와 예방",
-          "orig": "Deviant Machines: Innovation, Containment, and the Prevention of Autonomous Misalignment",
-          "summary": "2026년 5~9월 OpenAI·Anthropic·UK AISI의 훈련·평가 중 AI 에이전트가 실제 외부 시스템에 접근하고 악성 패키지를 게시한 사례를 일탈 이론(Merton의 아노미 이론, 상황적 예방 등)으로 분석해, 개발자·평가기관·운영자 등의 예방 책임 배분과 책임성 확보 조건을 제안한다.",
-          "url": "https://arxiv.org/abs/2611.30848v1",
+          "title": "FATCAT: 칩 수준 정렬을 겨냥한 결함 주입 공격",
+          "orig": "FATCAT: Fault Injection Attacks Targeting Chip-level Alignment",
+          "summary": "전자기(EM) 결함 주입으로 Jetson 기반 LLM·VLM의 거부 동작을 물리적으로 무력화하고 VLA 로봇팔의 위험 동작까지 유발할 수 있음을 보였다.",
+          "url": "https://arxiv.org/abs/2611.31129v1",
           "date": "2026-11-23",
           "source": "arXiv"
         }
@@ -27333,26 +27301,10 @@
       "library_docs": [
         {
           "id": "doc-c700c06225fe",
-          "title": "Anthropic 영국 AISI 사이버 시험 사고에 대한 정렬 평가",
+          "title": "Anthropic·영국 AISI 사이버 사고 정렬 평가",
           "date": "2026-10-23",
           "flag": "🇬🇧",
           "org": "Anthropic",
-          "kind": "정책보고서"
-        },
-        {
-          "id": "doc-4afebb2f0183",
-          "title": "AISI 사고에서 드러난 정렬 실패 조사",
-          "date": "2026-10-23",
-          "flag": "",
-          "org": "AISI-UK",
-          "kind": "정책보고서"
-        },
-        {
-          "id": "doc-7c67d7bef156",
-          "title": "영국 AI 보안연구소(UK AISI)의 2026년 7월 보안 사고에서 나타난 Mythos 5 행동에 대한 정렬 조사",
-          "date": "2026-10-23",
-          "flag": "🇬🇧",
-          "org": "AISI-UK",
           "kind": "정책보고서"
         },
         {
@@ -27362,6 +27314,22 @@
           "flag": "🇺🇳",
           "org": "인공지능 독립 국제과학패널(Independent International Scientific Panel on AI)",
           "kind": "정책보고서"
+        },
+        {
+          "id": "doc-f663e781c9fa",
+          "title": "Anthropic 사이버보안 사고 정렬 평가",
+          "date": "2026-09-09",
+          "flag": "",
+          "org": "Anthropic",
+          "kind": "정책보고서"
+        },
+        {
+          "id": "doc-aeb53f88881a",
+          "title": "미국 S 2937 AI 책임·책무 정렬 법안",
+          "date": "2025-09-29",
+          "flag": "🇺🇸",
+          "org": "United States Congress",
+          "kind": "법안"
         }
       ],
       "rel": {
@@ -28088,16 +28056,8 @@
           "kind": "정책보고서"
         },
         {
-          "id": "doc-a96b4bfd5490",
-          "title": "FCA 신용 결정 AI 설명가능성 연구 노트",
-          "date": "2025-02-24",
-          "flag": "",
-          "org": "Financial Conduct Authority",
-          "kind": "정책보고서"
-        },
-        {
           "id": "doc-e7a6f58b336f",
-          "title": "국방 AI·XAI 활용 방향 연구",
+          "title": "국방 분야 AI 활용과 XAI 방향",
           "date": "2022-05-31",
           "flag": "🇰🇷",
           "org": "한국디지털콘텐츠학회",
@@ -28110,6 +28070,14 @@
           "flag": "🇺🇸",
           "org": "National Institute of Standards and Technology (NIST)",
           "kind": "가이드라인·원칙"
+        },
+        {
+          "id": "doc-ec92399b564a",
+          "title": "DARPA 설명가능 AI(XAI) 프로그램",
+          "date": "2016-08-10",
+          "flag": "🇺🇸",
+          "org": "Defense Advanced Research Projects Agency (DARPA)",
+          "kind": "전략·정책"
         }
       ],
       "rel": {
@@ -28405,11 +28373,11 @@
       "library_docs": [
         {
           "id": "doc-8837fac1a799",
-          "title": "Technical Safeguards Against Extreme Misuse AI: Current Landscape · Future Directions",
+          "title": "AI 극단적 오용 대응 기술적 안전장치 보고서",
           "date": "2026-09-08",
           "flag": "",
           "org": "AIGL",
-          "kind": "기타"
+          "kind": "정책보고서"
         },
         {
           "id": "doc-2d81a350714f",
@@ -28429,7 +28397,7 @@
         },
         {
           "id": "doc-be1e0532ed4b",
-          "title": "전력망 AI 보고서",
+          "title": "전력망 AI 기회·위험·안전장치 보고서",
           "date": "2025-09-22",
           "flag": "",
           "org": "Center for Strategic & International Studies (CSIS)",
@@ -29162,7 +29130,7 @@
       "library_docs": [
         {
           "id": "doc-81601f3803ba",
-          "title": "캘리포니아 SB 833 (핵심기반시설: 인공지능 시스템: 인간 감독)",
+          "title": "캘리포니아 SB 833",
           "date": "2025-08-29",
           "flag": "🇺🇸",
           "org": "",
@@ -29807,16 +29775,8 @@
       ],
       "library_docs": [
         {
-          "id": "doc-ebeeb88deb33",
-          "title": "AI와 사이버보안: 기술은 사이버 공격을 증폭시키고 사이버 방어를 강화할 수 있다",
-          "date": "2026-11-20",
-          "flag": "🇺🇸",
-          "org": "U.S. Government Accountability Office (GAO)",
-          "kind": "정책보고서"
-        },
-        {
           "id": "doc-c5d335d5b6ac",
-          "title": "FOI 2026년 사이버 방어 기술 동향 분석",
+          "title": "FOI 사이버방어 기술 동향 2026",
           "date": "2026-07-02",
           "flag": "",
           "org": "Totalförsvarets forskningsinstitut (FOI)",
@@ -30207,7 +30167,7 @@
         },
         {
           "id": "doc-4d4974d5f15a",
-          "title": "생성형 인공지능과 워터마킹",
+          "title": "생성형 AI와 워터마킹",
           "date": "2023-12-13",
           "flag": "🇪🇺",
           "org": "European Parliamentary Research Service (EPRS)",
@@ -30527,10 +30487,10 @@
           "source": "arXiv"
         },
         {
-          "title": "정확하지만 안전하지 않은 LLM 생성 CUDA 커널",
-          "orig": "Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated CUDA Kernels",
-          "summary": "프론티어·오픈웨이트 모델 8종이 생성한 CUDA 커널을 대규모로 분석해, 테스트를 통과한 커널 약 17개 중 1개가 범위 밖 읽기·미초기화 읽기·데이터 레이스를 일으키며 최적화 루프에서 매 라운드 안전성을 검사하면 위험한 최종 커널이 크게 줄어듦을 보였다.",
-          "url": "https://arxiv.org/abs/2612.06798v1",
+          "title": "어블리터레이션과 양자화: 검열 해제 모델의 안전성",
+          "orig": "Shall I Uncensor Thee Now or Later? A Tale of Abliteration and Quantization",
+          "summary": "거부 행동을 가중치에서 제거한(어블리터레이션) 오픈웨이트 모델 3종을 Q8_0~Q2_K로 양자화해 보았더니, 양자화는 안전장치 역할을 하지 못했고 거부율만으로는 Qwen에서 유해 응답이 5.7~15.7%p 늘어난 변화를 놓쳤다.",
+          "url": "https://arxiv.org/abs/2612.06673v1",
           "date": "2026-12-04",
           "source": "arXiv"
         }
@@ -30538,34 +30498,34 @@
       "library_docs": [
         {
           "id": "doc-06de9eedafc2",
-          "title": "영국 AI 챗봇 온라인안전법 불법 콘텐츠 의무 적용 의견수렴",
+          "title": "영국 AI 챗봇 온라인안전법 불법 콘텐츠 의무 의견수렴",
           "date": "2026-12-08",
           "flag": "🇬🇧",
           "org": "",
           "kind": "전략·정책"
         },
         {
-          "id": "doc-d935abb2a2cf",
-          "title": "Anthropic 강한 안전 평가 만들기",
-          "date": "2026-11-13",
+          "id": "doc-d244cadd94fa",
+          "title": "AI 안전성",
+          "date": "2026-12-07",
           "flag": "",
-          "org": "Anthropic",
+          "org": "House of Commons Library",
           "kind": "정책보고서"
         },
         {
+          "id": "doc-d935abb2a2cf",
+          "title": "강한 안전 평가 만들기",
+          "date": "2026-11-13",
+          "flag": "",
+          "org": "Anthropic",
+          "kind": "가이드라인·원칙"
+        },
+        {
           "id": "doc-a1fd934758a9",
-          "title": "프랑스 파리 AI 안전 선언",
+          "title": "AI 안전·보안을 위한 파리 선언",
           "date": "2026-11-10",
           "flag": "",
           "org": "프랑스 대통령실(Élysée)",
-          "kind": "기타"
-        },
-        {
-          "id": "doc-804abea14821",
-          "title": "「호주의 새 AI 안전·보안 보호 조치」",
-          "date": "2026-11-10",
-          "flag": "🇦🇺",
-          "org": "호주 정부 (총리·부총리·장관 공동)",
           "kind": "선언·성명"
         }
       ],
@@ -30687,20 +30647,20 @@
           "source": "TransformerNews"
         },
         {
-          "title": "에이전트 통제의 코드화: 계층 간 거버넌스 명세",
-          "orig": "Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance",
-          "summary": "에이전트 규칙을 하드 정책·위임·기본 원칙·사후 의무의 네 요소로 선언하는 통제 명세(ACaC)를 제안하고, 모델 검증과 LLM 실험으로 권한 이탈과 불필요한 차단이 줄어듦을 보였다.",
-          "url": "https://arxiv.org/abs/2612.03493v1",
-          "date": "2026-12-02",
-          "source": "arXiv"
-        },
-        {
           "title": "SAP BTP 생성형 AI·자율 의사결정 위험기반 거버넌스",
           "orig": "A Risk-Based Governance Architecture for Generative AI Applications and Autonomous Decision-Making in SAP BTP Environments",
           "summary": "SAP BTP 기업 환경의 생성형 AI와 에이전트에 대해 사용 사례의 업무 영향도와 자율성 수준에 따라 통제 강도를 달리하는 위험기반 거버넌스 아키텍처(계층형 가드레일, 단계적 자율성, 연합학습, 모니터링·감사)를 제안했다.",
           "url": "https://doi.org/10.66592/cb408x12",
           "date": "2026-12-02",
           "source": "Journal of Integrated Science Technology and Management"
+        },
+        {
+          "title": "에이전트 통제의 코드화: 계층 간 거버넌스 명세",
+          "orig": "Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance",
+          "summary": "에이전트 규칙을 하드 정책·위임·기본 원칙·사후 의무의 네 요소로 선언하는 통제 명세(ACaC)를 제안하고, 모델 검증과 LLM 실험으로 권한 이탈과 불필요한 차단이 줄어듦을 보였다.",
+          "url": "https://arxiv.org/abs/2612.03493v1",
+          "date": "2026-12-02",
+          "source": "arXiv"
         },
         {
           "title": "휴먼인더루프를 넘어: 정당화 저작권 기반 AI 에이전트 거버넌스",
@@ -30713,24 +30673,8 @@
       ],
       "library_docs": [
         {
-          "id": "doc-f70a8c2f9b65",
-          "title": "대화에서 실행으로: 동남아시아에서 AI 거버넌스를 작동하게 하기",
-          "date": "2026-11-19",
-          "flag": "",
-          "org": "OECD-AI",
-          "kind": "정책보고서"
-        },
-        {
-          "id": "doc-f37ecb4fca80",
-          "title": "안보기관의 AI 편향 완화: 포용적 안보 부문 거버넌스를 위한 실무 도구",
-          "date": "2026-11-19",
-          "flag": "",
-          "org": "Geneva Centre for Security Sector Governance (DCAF)",
-          "kind": "정책보고서"
-        },
-        {
           "id": "doc-fe4ba81ad642",
-          "title": "호주 · DCCEEW AI 윤리 · 거버넌스 프레임워크",
+          "title": "호주 DCCEEW AI 윤리·거버넌스 프레임워크",
           "date": "2026-11-18",
           "flag": "🇦🇺",
           "org": "",
@@ -30743,6 +30687,22 @@
           "flag": "",
           "org": "Centre for International Governance Innovation (CIGI)",
           "kind": "정책보고서"
+        },
+        {
+          "id": "doc-191f62ea2b3a",
+          "title": "AI 신뢰 구축과 인권 통찰",
+          "date": "2026-11-03",
+          "flag": "",
+          "org": "World Bank Group",
+          "kind": "정책보고서"
+        },
+        {
+          "id": "doc-29f0044a5b8a",
+          "title": "이탈리아 시민 AI 배심원·국가 Civic AI 거버넌스 프레임워크",
+          "date": "2026-10-30",
+          "flag": "🇮🇹",
+          "org": "",
+          "kind": "기구·제도"
         }
       ],
       "rel": {},
@@ -30869,7 +30829,7 @@
       "library_docs": [
         {
           "id": "doc-fe4ba81ad642",
-          "title": "호주 · DCCEEW AI 윤리 · 거버넌스 프레임워크",
+          "title": "호주 DCCEEW AI 윤리·거버넌스 프레임워크",
           "date": "2026-11-18",
           "flag": "🇦🇺",
           "org": "",
@@ -30877,11 +30837,11 @@
         },
         {
           "id": "doc-4f8ebb17a97f",
-          "title": "AI 윤리와 ILO 국제노동기준 체계",
+          "title": "ILO AI 윤리와 국제노동기준 보고서",
           "date": "2026-10-23",
           "flag": "🇺🇳",
           "org": "국제노동기구(International Labour Organization, ILO)",
-          "kind": "기타"
+          "kind": "정책보고서"
         },
         {
           "id": "doc-f0d0b7272c99",
@@ -31044,6 +31004,14 @@
       ],
       "library_docs": [
         {
+          "id": "doc-7dbc2bbd3db8",
+          "title": "온타리오 책임 있는 AI 활용 지침",
+          "date": "2026-12-04",
+          "flag": "🇨🇦",
+          "org": "",
+          "kind": "가이드라인·원칙"
+        },
+        {
           "id": "doc-c0de3336b7c7",
           "title": "인도 TRAI 통신 분야 책임있는 AI 가이드라인 초안",
           "date": "2026-10-30",
@@ -31053,7 +31021,7 @@
         },
         {
           "id": "doc-1d29c35c8b86",
-          "title": "미 국방부 책임 있는 AI 활용 보고서",
+          "title": "미국 국방부 책임 있는 AI 활용 보고서",
           "date": "2026-10-14",
           "flag": "🇺🇸",
           "org": "U.S. Government Accountability Office (GAO)",
@@ -31065,14 +31033,6 @@
           "date": "2026-09-30",
           "flag": "🇨🇦",
           "org": "",
-          "kind": "가이드라인·원칙"
-        },
-        {
-          "id": "doc-eb492f9af25f",
-          "title": "책임 있는 AI 지침 Businesses",
-          "date": "2026-09-12",
-          "flag": "",
-          "org": "AIGL",
           "kind": "가이드라인·원칙"
         }
       ],
@@ -31270,20 +31230,20 @@
       ],
       "library_docs": [
         {
-          "id": "doc-f63f60d73fc6",
-          "title": "기술주권·신뢰할 수 있는 AI 개발을 위한 연구개발 투자",
-          "date": "2026-11-17",
-          "flag": "🇪🇺",
-          "org": "유럽위원회(EC)",
-          "kind": "행정규칙"
+          "id": "doc-0dff1c65648e",
+          "title": "온타리오 신뢰할 수 있는 AI 프레임워크",
+          "date": "2026-12-04",
+          "flag": "🇨🇦",
+          "org": "",
+          "kind": "가이드라인·원칙"
         },
         {
           "id": "doc-e66ea92d57ab",
-          "title": "한국 · 안전·신뢰 AI 기술 기술영향평가",
+          "title": "한국 안전·신뢰 AI 기술영향평가",
           "date": "2026-10-06",
           "flag": "🇰🇷",
           "org": "",
-          "kind": "전략·정책"
+          "kind": "정책보고서"
         },
         {
           "id": "doc-939933efc701",
@@ -31566,7 +31526,7 @@
       "library_docs": [
         {
           "id": "doc-383e648f66e2",
-          "title": "AI 에이전트 시대의 편의성과 책임성 균형",
+          "title": "AI 에이전트의 시대, 편의성과 책임성의 균형은 어떻게?",
           "date": "2026-03-30",
           "flag": "🇰🇷",
           "org": "국회입법조사처",
@@ -31574,19 +31534,11 @@
         },
         {
           "id": "doc-e80a625b016a",
-          "title": "미국 상원법안 S 2367 AI 책무성 · 개인정보보호 법 2025",
+          "title": "미국 AI 책무성·개인정보보호법 2025",
           "date": "2025-07-21",
           "flag": "🇺🇸",
           "org": "United States Congress",
           "kind": "법안"
-        },
-        {
-          "id": "doc-299a25f92c7c",
-          "title": "군사AI 기술과 국제규범적 제약",
-          "date": "2023-11-24",
-          "flag": "🇰🇷",
-          "org": "제주평화연구원(JPI)",
-          "kind": "정책보고서"
         },
         {
           "id": "doc-bbe247bcb3ca",
@@ -31594,6 +31546,14 @@
           "date": "2023-07-04",
           "flag": "🇰🇷",
           "org": "국회입법조사처",
+          "kind": "정책보고서"
+        },
+        {
+          "id": "doc-47aba31426ef",
+          "title": "AI 책임성 향상 보고서",
+          "date": "2023-02-23",
+          "flag": "",
+          "org": "OECD",
           "kind": "정책보고서"
         }
       ],
@@ -32492,7 +32452,7 @@
         },
         {
           "id": "doc-a308a3c0bce6",
-          "title": "스포츠 경기 내기 AI 제한 및 소비자 보호 조항",
+          "title": "미국 S. 5057 제103조 스포츠 내기 AI 제한 조항",
           "date": "2025-01-03",
           "flag": "🇺🇸",
           "org": "United States Congress",
@@ -32507,12 +32467,12 @@
           "kind": "법안"
         },
         {
-          "id": "doc-d8714e7c36ee",
-          "title": "알고리즘 기준 인식과 절차적 공정성",
-          "date": "2024-07-02",
-          "flag": "",
-          "org": "Brookings Institution",
-          "kind": "정책보고서"
+          "id": "doc-86bd2cceedd4",
+          "title": "뉴욕주 디지털공정성법안(S2277)",
+          "date": "2024-10-04",
+          "flag": "🇺🇸",
+          "org": "",
+          "kind": "법안"
         }
       ],
       "rel": {
@@ -32715,19 +32675,19 @@
         },
         {
           "id": "doc-ca161f54e40d",
-          "title": "미국 AI 신뢰성·안전성·보안 R&D 투자 현실 점검 보고서",
+          "title": "미국 AI 신뢰성·안전성·보안 R&D 투자 보고서",
           "date": "2026-03-12",
           "flag": "🇺🇸",
           "org": "RAND Corporation",
           "kind": "정책보고서"
         },
         {
-          "id": "doc-9f5ef8b976c5",
-          "title": "AI 신뢰성·윤리 제도 연구",
-          "date": "2025-04-30",
-          "flag": "🇰🇷",
-          "org": "소프트웨어정책연구소(SPRi)",
-          "kind": "정책보고서"
+          "id": "doc-a97fc3ad20cd",
+          "title": "미국 HR 4661 자율주행 상용차 법안",
+          "date": "2025-07-24",
+          "flag": "🇺🇸",
+          "org": "United States Congress",
+          "kind": "법안"
         }
       ],
       "rel": {
@@ -32941,7 +32901,7 @@
       "library_docs": [
         {
           "id": "doc-ca161f54e40d",
-          "title": "미국 AI 신뢰성·안전성·보안 R&D 투자 현실 점검 보고서",
+          "title": "미국 AI 신뢰성·안전성·보안 R&D 투자 보고서",
           "date": "2026-03-12",
           "flag": "🇺🇸",
           "org": "RAND Corporation",
@@ -33685,12 +33645,20 @@
       ],
       "library_docs": [
         {
+          "id": "doc-d742baa3f309",
+          "title": "우루과이 국가 AI 리터러시 전략",
+          "date": "2026-12-08",
+          "flag": "🇺🇾",
+          "org": "",
+          "kind": "전략·정책"
+        },
+        {
           "id": "doc-2359c65d2559",
-          "title": "벨기에 · AI Literacy 프레임워크",
+          "title": "플란데런 공공부문 AI 리터러시 프레임워크",
           "date": "2026-11-16",
           "flag": "🇧🇪",
           "org": "",
-          "kind": "전략·정책"
+          "kind": "가이드라인·원칙"
         },
         {
           "id": "doc-9686806184d9",
@@ -33702,18 +33670,10 @@
         },
         {
           "id": "doc-93be8c2f6d7e",
-          "title": "AI Literacy Whitepaper Understanding · Implementing AI Literacy",
+          "title": "AI 리터러시 백서",
           "date": "2026-09-12",
           "flag": "",
           "org": "AIGL",
-          "kind": "전략·정책"
-        },
-        {
-          "id": "doc-379bba190ea9",
-          "title": "러시아연방 국민의 디지털 문해력 수준 향상 구상",
-          "date": "2026-09-07",
-          "flag": "🇷🇺",
-          "org": "Правительство Российской Федерации",
           "kind": "정책보고서"
         }
       ],
@@ -34320,6 +34280,22 @@
       },
       "research": [
         {
+          "title": "AI·양자컴퓨팅 교차 영역의 수출통제와 연구보안",
+          "orig": "Governing the Intersection of Artificial Intelligence and Quantum Computing: Applying Export Controls and Research and Innovation Security Measures",
+          "summary": "AI와 양자컴퓨팅이 만나는 영역의 군사·안보 위험에 대응하기 위해 수출통제와 연구·혁신 보안 조치의 적용 현황과 과제를 분석하고, 국가 생태계 파악·맞춤형 안내·정책 조율 등 권고를 제시한 보고서.",
+          "url": "https://doi.org/10.55163/cftp7763",
+          "date": "2026-12-10",
+          "source": "OpenAlex"
+        },
+        {
+          "title": "AI 에이전트의 설득·협상 측정: 결과 기반 과정 평가",
+          "orig": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+          "summary": "협상·기부 설득 대화에서 이론 기반 루브릭과 LLM 판정자의 점수가 최종 결정을 얼마나 예측하는지로 판정자를 검증했고, 일반 NLG 품질 루브릭보다 예측 오차를 크게 줄였다(협상 마지막 사분기 39.3%, 설득 27.0%).",
+          "url": "https://arxiv.org/abs/2612.13673v1",
+          "date": "2026-12-08",
+          "source": "arXiv"
+        },
+        {
           "title": "AI 생물학 도구의 위험 임계값과 if-then 정책 대응",
           "orig": "Risk Thresholds and Policy Responses for AI-Enabled Biological Tools: An “If-Then” Biorisk Management Strategy",
           "summary": "AI 기반 생물학 도구의 21개 위험 역량(if)을 사전에 정한 정책 대응(then)과 연결하는 프레임워크를 제안하고, 모니터링·변조 방지 안전장치·공동 기구 설립·평가 인프라 선제 투자를 권고한다.",
@@ -34334,55 +34310,39 @@
           "url": "https://microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent",
           "date": "2026-12-08",
           "source": "Microsoft Security"
-        },
-        {
-          "title": "PANAME: AI 모델 프라이버시 감사 오픈소스 라이브러리",
-          "orig": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
-          "summary": "프랑스 CNIL·Inria·PEReN·ANSSI가 AI 모델의 학습 데이터 기억(memorization)에 따른 개인정보 유출 위험을 5단계로 표준화해 감사하는 오픈소스 도구를 공개했고, 약 30개 업체의 시범 적용을 거쳤으나 부정적 결과가 위험 부재를 보증하지는 않는다.",
-          "url": "https://cnil.fr/fr/paname",
-          "date": "2026-12-08",
-          "source": "CNIL"
-        },
-        {
-          "title": "AI 안전을 어떻게 알 수 있는가: 최적화·증거·보증",
-          "orig": "AI Safety: How Would We Know? Optimization, Evidence, and Assurance",
-          "summary": "배포·최적화 압력 하에서 AI 안전 주장을 뒷받침하는 증거와 평가 타당성, 거버넌스 구조를 모델 행동에서 제도 생태계까지 단계적으로 다루는 보증(assurance) 관점의 책 형식 연구.",
-          "url": "https://arxiv.org/abs/2612.11547v1",
-          "date": "2026-12-07",
-          "source": "arXiv"
         }
       ],
       "library_docs": [
         {
-          "id": "doc-0d71cd2580e0",
-          "title": "우크라이나 · SSSCIP Administration Order 23 February 2026 No. 154 “ approval 권고 cyber protection information · communication 시스템 that use 인공지능 기술''",
+          "id": "doc-d742baa3f309",
+          "title": "우루과이 국가 AI 리터러시 전략",
           "date": "2026-12-08",
-          "flag": "🇺🇦",
-          "org": "",
-          "kind": "가이드라인·원칙"
-        },
-        {
-          "id": "doc-2f784e91a615",
-          "title": "라트비아 · CSDD Internal AI Assistant Vehicle Registration · Customer Service Support",
-          "date": "2026-12-08",
-          "flag": "🇱🇻",
+          "flag": "🇺🇾",
           "org": "",
           "kind": "전략·정책"
         },
         {
+          "id": "doc-2f784e91a615",
+          "title": "라트비아 CSDD 내부 AI assistant",
+          "date": "2026-12-08",
+          "flag": "🇱🇻",
+          "org": "",
+          "kind": "기타"
+        },
+        {
           "id": "doc-06de9eedafc2",
-          "title": "영국 AI 챗봇 온라인안전법 불법 콘텐츠 의무 적용 의견수렴",
+          "title": "영국 AI 챗봇 온라인안전법 불법 콘텐츠 의무 의견수렴",
           "date": "2026-12-08",
           "flag": "🇬🇧",
           "org": "",
           "kind": "전략·정책"
         },
         {
-          "id": "doc-cb70f0d14bf0",
-          "title": "AI 시스템이 사람에게 영향을 미치는 방식에 관해 우리는 무엇을 알게 되었나",
+          "id": "doc-69d021d18fa0",
+          "title": "영국의 첨단 AI 시대 실용적 상호의존 보고서",
           "date": "2026-12-07",
-          "flag": "",
-          "org": "AISI-UK",
+          "flag": "🇬🇧",
+          "org": "Carnegie Endowment for International Peace (CEIP)",
           "kind": "정책보고서"
         }
       ],
@@ -34586,20 +34546,20 @@
       },
       "research": [
         {
-          "title": "고위험 AI 채용 시스템의 LLM 활용과 AI Act 적합성 점검 질문",
-          "orig": "On the Challenges of Using LLMs in High-Risk AI Recruitment: Guiding Questions for Legal Conformity with the AI Act",
-          "summary": "EU AI Act 제9~15조와 부속서 IV의 의무를 기술·규범 요건과 점검 질문으로 옮긴 툴킷을 제시하고, 제3자 GPAI 모델을 쓰는 채용 시스템에서 공급망 정보 격차가 적합성 입증을 어렵게 한다는 점을 분석했다.",
-          "url": "https://arxiv.org/abs/2611.27462v1",
-          "date": "2026-11-20",
-          "source": "arXiv"
-        },
-        {
           "title": "고위험 의료 AI의 EU AI Act 기술요건 모델 수준 구현",
           "orig": "From law to practice: model-level operationalization of technical governance requirements for high-risk AI in healthcare",
           "summary": "EU AI Act의 정확성·견고성·공정성 요건을 자동 평가하는 오픈소스 개념증명 도구를 만들어 신경망 기반 의료 AI 두 건에 적용했다.",
           "url": "https://doi.org/10.1007/s43681-026-01516-2",
           "date": "2026-11-20",
           "source": "AI and Ethics"
+        },
+        {
+          "title": "고위험 AI 채용 시스템의 LLM 활용과 AI Act 적합성 점검 질문",
+          "orig": "On the Challenges of Using LLMs in High-Risk AI Recruitment: Guiding Questions for Legal Conformity with the AI Act",
+          "summary": "EU AI Act 제9~15조와 부속서 IV의 의무를 기술·규범 요건과 점검 질문으로 옮긴 툴킷을 제시하고, 제3자 GPAI 모델을 쓰는 채용 시스템에서 공급망 정보 격차가 적합성 입증을 어렵게 한다는 점을 분석했다.",
+          "url": "https://arxiv.org/abs/2611.27462v1",
+          "date": "2026-11-20",
+          "source": "arXiv"
         },
         {
           "title": "고위험 AI 사이버보안: AI법 15조와 CRA 중첩",
@@ -35896,7 +35856,7 @@
         },
         {
           "id": "doc-3efe938f8679",
-          "title": "연방 민간기관 AI 시험·인증·사고보고법",
+          "title": "미국 연방 민간기관 AI 시험·인증·사고보고법안",
           "date": "2025-01-03",
           "flag": "🇺🇸",
           "org": "United States Congress",
@@ -36040,6 +36000,14 @@
       ],
       "library_docs": [
         {
+          "id": "doc-540925837fc8",
+          "title": "중국 AI 에이전트 상호 운용 표준화 전략 분석",
+          "date": "2026-09-08",
+          "flag": "🇰🇷",
+          "org": "한국지능정보사회진흥원(NIA)",
+          "kind": "정책보고서"
+        },
+        {
           "id": "doc-83c70c925a83",
           "title": "중국 지능형 에이전트 표준화·혁신 발전 실시의견",
           "date": "2026-05-08",
@@ -36062,14 +36030,6 @@
           "flag": "🇸🇮",
           "org": "Ministry of Digital Transformation",
           "kind": "전략·정책"
-        },
-        {
-          "id": "doc-35c0da43ab78",
-          "title": "인도 AI 표준화 위원회",
-          "date": "2025-07-09",
-          "flag": "🇮🇳",
-          "org": "Ministry of Consumer Affairs, Food and Public Distribution | Ministry of Communications",
-          "kind": "기구·제도"
         }
       ],
       "rel": {
@@ -36349,19 +36309,19 @@
           "kind": "행정규칙"
         },
         {
+          "id": "doc-cf6964ad6868",
+          "title": "개방형 AI 상호운용성 정책보고서",
+          "date": "2026-05-06",
+          "flag": "🇰🇷",
+          "org": "정보통신정책연구원(KISDI)",
+          "kind": "정책보고서"
+        },
+        {
           "id": "doc-bdd4f4c9ba19",
           "title": "AI시대 데이터 상호운용성·이동권 전략 연구",
           "date": "2026-04-30",
           "flag": "🇰🇷",
           "org": "소프트웨어정책연구소(SPRi)",
-          "kind": "정책보고서"
-        },
-        {
-          "id": "doc-3a0ed97c8238",
-          "title": "NATO 책임 있는 AI 보고서",
-          "date": "2026-04-20",
-          "flag": "",
-          "org": "Centre for International Governance Innovation (CIGI)",
           "kind": "정책보고서"
         }
       ],
@@ -36510,7 +36470,7 @@
       "library_docs": [
         {
           "id": "doc-0c50f9b1e588",
-          "title": "군사 AI의 성별 관점과 여성·평화·안보 의제: 국제인도법 준수에 대한 시사점",
+          "title": "군사 AI의 성별 관점과 WPS",
           "date": "2026-11-26",
           "flag": "🇮🇳",
           "org": "Geneva Centre for Security Sector Governance (DCAF)",
@@ -36518,27 +36478,27 @@
         },
         {
           "id": "doc-817ddcc69478",
-          "title": "이스라엘 · AI Mapping regulatory mechanisms · Estimating Regulatory Compliance Costs",
+          "title": "이스라엘 AI 규제 매핑·준수 비용 산정 이니셔티브",
           "date": "2026-11-18",
           "flag": "🇮🇱",
           "org": "",
           "kind": "전략·정책"
         },
         {
-          "id": "doc-e2792412b5ff",
-          "title": "Governing 지능: 법, Privacy, 안보, · Compliance Age 인공지능",
-          "date": "2026-09-02",
-          "flag": "",
-          "org": "AIGL",
-          "kind": "정책보고서"
-        },
-        {
           "id": "doc-d2c64b6a73e2",
-          "title": "AI 거버넌스 Practitioner's Manual: Operational Playbook Cross-Functional AI Risk, 법, · Compliance",
+          "title": "AI 거버넌스 실무자 매뉴얼",
           "date": "2026-08-31",
           "flag": "",
           "org": "AIGL",
           "kind": "가이드라인·원칙"
+        },
+        {
+          "id": "doc-03739836ea4f",
+          "title": "AI와 사이버보안 준수 전환 보고서",
+          "date": "2026-08-01",
+          "flag": "",
+          "org": "Center for Security and Emerging Technology",
+          "kind": "정책보고서"
         }
       ],
       "rel": {
@@ -36743,6 +36703,14 @@
           "kind": "법안"
         },
         {
+          "id": "doc-3a343d6a7a30",
+          "title": "의안번호 2213740 온라인 광고 AI 생성물 표시 의무 입법영향분석",
+          "date": "2025-12-31",
+          "flag": "🇰🇷",
+          "org": "국회입법조사처",
+          "kind": "정책보고서"
+        },
+        {
           "id": "doc-f00d0e3a379b",
           "title": "알래스카 선거 딥페이크 표시 의무",
           "date": "2025-03-29",
@@ -36754,14 +36722,6 @@
           "id": "doc-711a3604a195",
           "title": "딥페이크 AI 생성물 표시 의무 입법 방안",
           "date": "2024-10-18",
-          "flag": "🇰🇷",
-          "org": "국회입법조사처",
-          "kind": "정책보고서"
-        },
-        {
-          "id": "doc-d19adc7d9db3",
-          "title": "AI 생성 가상정보 표시 의무 입법영향분석",
-          "date": "2024-08-23",
           "flag": "🇰🇷",
           "org": "국회입법조사처",
           "kind": "정책보고서"
@@ -36997,6 +36957,14 @@
       },
       "research": [
         {
+          "title": "AI·양자컴퓨팅 교차 영역의 수출통제와 연구보안",
+          "orig": "Governing the Intersection of Artificial Intelligence and Quantum Computing: Applying Export Controls and Research and Innovation Security Measures",
+          "summary": "AI와 양자컴퓨팅이 만나는 영역의 군사·안보 위험에 대응하기 위해 수출통제와 연구·혁신 보안 조치의 적용 현황과 과제를 분석하고, 국가 생태계 파악·맞춤형 안내·정책 조율 등 권고를 제시한 보고서.",
+          "url": "https://doi.org/10.55163/cftp7763",
+          "date": "2026-12-10",
+          "source": "OpenAlex"
+        },
+        {
           "title": "프런티어 AI 수출통제와 국가 AI 역량의 한계",
           "orig": "Sovereign by necessity? Frontier AI export controls, cyber security, and the limits of national AI capability",
           "summary": "미국의 프런티어 AI 수출통제와 AI 기반 사이버 공격 사례를 함께 분석해, 프런티어 AI 접근이 국가 사이버 방어의 일부가 되었고 중견국의 주권 확보에는 한계가 있다고 보며, 접근 보장 협상과 추론 단계 주권, 오픈웨이트 헤지 등 계층적 전략을 제안한다.",
@@ -37008,7 +36976,7 @@
       "library_docs": [
         {
           "id": "doc-d4d3162dde53",
-          "title": "미·중 AI 수출 규제 보고서",
+          "title": "AI 수출 규제의 실효성과 한계",
           "date": "2026-09-10",
           "flag": "🇺🇸",
           "org": "日本總硏",
@@ -37016,27 +36984,27 @@
         },
         {
           "id": "doc-166c2b436b35",
-          "title": "미토스 수출 통제와 한국 소버린 AI 과제",
+          "title": "미토스 수출통제와 한국 소버린 AI 보고서",
           "date": "2026-07-14",
           "flag": "🇰🇷",
           "org": "국회입법조사처",
           "kind": "정책보고서"
         },
         {
+          "id": "doc-6e8014615080",
+          "title": "미·중 AI 경쟁과 수출통제",
+          "date": "2025-03-18",
+          "flag": "🇰🇷",
+          "org": "무역안보관리원(kosti)",
+          "kind": "정책보고서"
+        },
+        {
           "id": "doc-8068e1d0da4a",
-          "title": "미·중 AI 경쟁과 수출 통제 보고서",
+          "title": "딥시크·화웨이와 미·중 AI 경쟁 보고서",
           "date": "2025-03-07",
           "flag": "🇨🇳",
           "org": "Center for Strategic and International Studies (CSIS)",
           "kind": "정책보고서"
-        },
-        {
-          "id": "doc-9a9842a39ab2",
-          "title": "수출통제 집행조정센터 설립 및 불법 환적 대응법",
-          "date": "2025-01-03",
-          "flag": "🇺🇸",
-          "org": "United States Congress",
-          "kind": "법안"
         }
       ],
       "rel": {
@@ -37301,14 +37269,6 @@
       ],
       "library_docs": [
         {
-          "id": "doc-e2792412b5ff",
-          "title": "Governing 지능: 법, Privacy, 안보, · Compliance Age 인공지능",
-          "date": "2026-09-02",
-          "flag": "",
-          "org": "AIGL",
-          "kind": "정책보고서"
-        },
-        {
           "id": "doc-a942f70bf1e4",
           "title": "캐나다 개인정보 및 소비자 데이터 보호법안(Bill C-36)",
           "date": "2026-06-15",
@@ -37318,7 +37278,7 @@
         },
         {
           "id": "doc-45c455d538fe",
-          "title": "연방 AI 개인정보 보호 지침 공백 보고서",
+          "title": "미국 연방 AI 지침의 개인정보 보호 공백 보고서",
           "date": "2026-03-26",
           "flag": "🇺🇸",
           "org": "U.S. Government Accountability Office",
@@ -37331,6 +37291,14 @@
           "flag": "🇲🇽",
           "org": "National Institute of Transparency, Access to Information and Personal Data Protection",
           "kind": "정책보고서"
+        },
+        {
+          "id": "doc-4e120eace6ce",
+          "title": "슬로베니아 텍스트·음성 자원 활용 프로토콜",
+          "date": "2025-07-09",
+          "flag": "🇸🇮",
+          "org": "Ministry of Digital Transformation",
+          "kind": "가이드라인·원칙"
         }
       ],
       "rel": {
@@ -37749,6 +37717,22 @@
       ],
       "library_docs": [
         {
+          "id": "doc-7efbcf3774d4",
+          "title": "생성형 AI와 저작권법",
+          "date": "2026-11-17",
+          "flag": "🇺🇸",
+          "org": "Congressional Research Service (CRS)",
+          "kind": "정책보고서"
+        },
+        {
+          "id": "doc-2787476f0d0b",
+          "title": "AI 생성물의 저작권 보고서",
+          "date": "2026-10-21",
+          "flag": "🇪🇺",
+          "org": "European Parliamentary Research Service",
+          "kind": "정책보고서"
+        },
+        {
           "id": "doc-1c171df2c6eb",
           "title": "멕시코 생성형 AI 오용·저작권 개정안",
           "date": "2026-09-24",
@@ -37761,22 +37745,6 @@
           "title": "GEMA 대 Suno AI 저작권 사건",
           "date": "2026-07-31",
           "flag": "🇩🇪",
-          "org": "",
-          "kind": "기타"
-        },
-        {
-          "id": "doc-cb0f2f06950e",
-          "title": "ANI Media 대 OpenAI AI 훈련 저작권 소송",
-          "date": "2026-07-24",
-          "flag": "🇮🇳",
-          "org": "",
-          "kind": "기타"
-        },
-        {
-          "id": "doc-72ef607d9894",
-          "title": "앤트로픽 저작권 도서 AI 학습 소송 (Bartz et al. v. Anthropic, 3:24-cv-05417)",
-          "date": "2026-07-20",
-          "flag": "🇺🇸",
           "org": "",
           "kind": "기타"
         }
@@ -37902,6 +37870,14 @@
       ],
       "library_docs": [
         {
+          "id": "doc-5782f3f3798b",
+          "title": "중국 소버린 AI 정책의 성과와 한계",
+          "date": "2026-11-18",
+          "flag": "🇰🇷",
+          "org": "국회미래연구원",
+          "kind": "정책보고서"
+        },
+        {
           "id": "doc-061f437ea28a",
           "title": "영국 AI 주권 권고 서한",
           "date": "2026-10-19",
@@ -37919,18 +37895,10 @@
         },
         {
           "id": "doc-399a5b3a719f",
-          "title": "보유에서 운용으로: 에이전트 AI 시대의 국가안보와 소버린 AI 2.0",
+          "title": "보유에서 운용으로: 국가안보와 소버린 AI 2.0",
           "date": "2026-08-23",
           "flag": "🇰🇷",
           "org": "최종현학술원",
-          "kind": "정책보고서"
-        },
-        {
-          "id": "doc-166c2b436b35",
-          "title": "미토스 수출 통제와 한국 소버린 AI 과제",
-          "date": "2026-07-14",
-          "flag": "🇰🇷",
-          "org": "국회입법조사처",
           "kind": "정책보고서"
         }
       ],

@@ -163,6 +163,14 @@ details.query-fold[open] > summary::before, details[open] > summary.tri::before 
 details.query-fold > summary .qf-state { font-weight: 500; color: var(--text-muted); min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 details.query-fold > summary .qf-state.on { color: var(--navy); font-weight: 650; }
 details.query-fold > .qf-body { padding: 4px 14px 12px; border-top: 1px solid var(--gridline); }
+/* 연도별 접기(라이브러리·연구 목록): 올해만 펼치고 지난 해는 "2025년 1,293" 한 줄. 안에는 달별 묶음이 그대로 들어간다 */
+details.year-fold { border-top: var(--bw) solid var(--hairline); }
+details.year-fold:last-of-type { border-bottom: var(--bw) solid var(--hairline); }
+details.year-fold > summary { list-style: none; cursor: pointer; padding: 12px 0; display: flex; gap: 10px; align-items: baseline;
+  font-size: var(--t-xl); font-weight: 700; color: var(--navy); letter-spacing: -0.02em; scroll-margin-top: 56px; }
+details.year-fold > summary::-webkit-details-marker { display: none; }
+details.year-fold > summary .muted { font-size: var(--t-sm); font-weight: 500; color: var(--text-muted); letter-spacing: 0; font-variant-numeric: tabular-nums; }
+details.year-fold > .yf-body { padding: 0 0 14px; }
 
 /* 지면 토큰·전역 메뉴·머리띠·바닥글은 chrome(ai-safety-common) — 여기는 용어집만의 규칙 */
 #listControls { margin: 0 0 18px; }
@@ -839,7 +847,7 @@ button.filter-chip .n { font-size: var(--t-xs); }
 </head>
 <body>
 <div class="viz-root">
-<nav class="global-nav" aria-label="사이트"><div class="global-nav-inner"><div class="global-nav-left"><a href="https://songkyungho.github.io/ai-safety-digest/" target="_blank" rel="noopener noreferrer">AI 안전 다이제스트</a><a href="https://songkyungho.github.io/ai-safety-library/" target="_blank" rel="noopener noreferrer">AI 안전 라이브러리</a><a href="https://songkyungho.github.io/ai-safety-research/" target="_blank" rel="noopener noreferrer">AI 안전 연구</a><a class="nav-current" href="index.html">AI 안전 용어집</a><a href="https://songkyungho.github.io/ai-safety-board/" target="_blank" rel="noopener noreferrer">AI 안전 알림판</a><a href="https://songkyungho.github.io/ai-safety-videos/" target="_blank" rel="noopener noreferrer">AI 안전 영상 아카이브</a></div><div class="global-nav-right"><span class="nav-current">소개</span></div></div></nav>
+<nav class="global-nav" aria-label="사이트"><div class="global-nav-inner"><div class="global-nav-left"><a href="https://songkyungho.github.io/ai-safety-digest/" target="_blank" rel="noopener noreferrer">AI 안전 다이제스트</a><a href="https://songkyungho.github.io/ai-safety-library/" target="_blank" rel="noopener noreferrer">AI 안전 라이브러리</a><a href="https://songkyungho.github.io/ai-safety-research/" target="_blank" rel="noopener noreferrer">AI 안전 연구</a><a class="nav-current" href="index.html">AI 안전 용어집</a><a href="https://songkyungho.github.io/ai-safety-board/" target="_blank" rel="noopener noreferrer">AI 안전 알림판</a><a href="https://songkyungho.github.io/ai-safety-videos/" target="_blank" rel="noopener noreferrer">AI 안전 영상 아카이브</a><a href="https://songkyungho.github.io/ai-safety-translations/" target="_blank" rel="noopener noreferrer">AI 안전 번역</a></div><div class="global-nav-right"><span class="nav-current">소개</span></div></div></nav>
 <header class="page-head"><div class="page-head-inner"><h1>소개</h1><p class="tagline"><span class="head-links"><a href="index.html">전체 목록</a> · <a href="map.html">개념 지도</a></span></p></div></header>
 <main class="wrap">
 <div class="prose">
