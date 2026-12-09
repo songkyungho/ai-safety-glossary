@@ -1308,8 +1308,6 @@ def index_page(data):
     for e in ents:
         e["chapter_color"] = e["color"]
     cards = "".join(card_html(e) for e in ents)
-    c = data.get("corpus") or {}
-    corpus_note = html.escape("동향 코퍼스 {:,}건 기준".format(c["docs"])) if c.get("docs") else ""
     body = f"""{ui.omnibox_html()}
 {LEGEND}
 <div id="listControls">
@@ -1330,7 +1328,7 @@ def index_page(data):
     <button class="filter-chip" id="toggleAll" type="button">모두 펼치기</button>
   </div>
 </div>
-<p class="result-line" id="resultLine" data-corpus="{corpus_note}">{len(ents)}개 표제어</p>
+<p class="result-line" id="resultLine"></p>
 <div id="termList">{cards}</div>
 {rail_html(data)}
 <p class="empty-note" id="emptyNote">검색 결과가 없습니다.</p>
@@ -1409,8 +1407,7 @@ def index_page(data):
     });
     list.appendChild(frag);
     note.style.display = shown ? 'none' : 'block';
-    var corpus = line.dataset.corpus ? ' · ' + line.dataset.corpus : '';
-    line.textContent = (shown === total ? total + '개 표제어' : shown + ' / ' + total + '개 표시') + corpus;
+    line.textContent = shown === total ? '' : shown + '개 표시';  // 다 보일 때는 건수를 적지 않는다
     syncChips();
     syncUrl();
   }

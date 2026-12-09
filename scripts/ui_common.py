@@ -46,8 +46,7 @@ def omnibox_html() -> str:
 def page(title: str, current: str, body: str, *, css: str = "", head_count=None, extra_js: str = "") -> str:
     """완성된 HTML 한 장. 첫 화면은 사이트 이름 + 금색 단추(개념 지도) + 표제어 수, 하위 쪽은 제목 + 링크 한 줄."""
     if current == "index.html":
-        tagline = (f'AI 안전 관점으로 풀어 쓴 핵심 용어 <span id="headCount">{head_count or 0}</span>개.'
-                   + chrome.byline_html())
+        tagline = chrome.tagline_html(SITE_KEY)  # 머리말에는 표제어 수를 넣지 않는다(head_count는 옛 인자)
     else:
         tagline = '<span class="head-links">' + " · ".join(
             f'<a href="{html.escape(h)}">{html.escape(l)}</a>' for h, l in HEAD_LINKS.get(current, [])) + "</span>"
