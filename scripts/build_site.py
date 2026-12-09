@@ -183,6 +183,13 @@ button.filter-chip.active .n {
   overflow: hidden;
 }
 .rec-bar i { display: block; height: 100%; background: var(--gold); }
+.term-usage dl {
+  display: grid; grid-template-columns: 5.5em 1fr; gap: 3px 10px; margin: 4px 0 0;
+  font-size: var(--t-sm); color: var(--text-secondary); font-variant-numeric: tabular-nums;
+}
+.term-usage dt { color: var(--text-muted); }
+.term-usage dd { margin: 0; }
+.term-usage b { color: var(--ink); font-weight: 650; }
 .term-variants {
   margin-top: 7px; font-size: var(--t-xs); color: var(--text-muted);
   letter-spacing: -0.01em;
@@ -371,7 +378,7 @@ details.term-more {
   margin-top: 10px; border-top: 1px solid var(--gridline); padding-top: 8px;
 }
 details.term-more summary {
-  cursor: pointer; font-size: var(--t-xs); font-weight: 700; color: var(--text-muted);
+  cursor: pointer; font-size: var(--t-sm); font-weight: 700; color: var(--text-secondary);
   letter-spacing: -0.02em;
 }
 details.term-more summary:hover { color: var(--ink); }
@@ -797,21 +804,27 @@ def sibling_html(e):
 
 
 def metrics_html(e):
+    """펼친 카드 맨 아래 '쓰임' 구역: 표기별 문서 수와 코퍼스 지표를 이름표·값 두 칸의 줄로 (2026-12-09).
+    전에는 이름표 없는 작은 글씨 두 줄이었다."""
     m = e["metrics"]
-    out = []
+    rows = []
+    for k, v in e.get("variants") or []:
+        parts = []
+        for x in v.split(" / "):
+            mm = re.match(r"^(.*)\((\d[\d,]*)\)$", x.strip())
+            parts.append(f'{html.escape(mm.group(1))} <b>{mm.group(2)}</b>' if mm else html.escape(x))
+        rows.append((f"{k} 표기", " · ".join(parts)))
     if e["source"] in ("digest", "both"):
         rec_pct = round((m.get("recency") or 0) * 100)
-        out.append(
-            f'<span title="동향 코퍼스 문서 수">동향 문서 <b>{m.get("df", 0)}</b></span>'
-            f'<span title="등장한 서로 다른 달 수">기간 <b>{m.get("months", 0)}</b>개월</span>'
-            f'<span title="최근 12개월 비중">최근 <b>{rec_pct}%</b>'
-            f'<span class="rec-bar"><i style="width:{rec_pct}%"></i></span></span>'
-            f'<span title="원문이 괄호로 뜻을 풀어 쓴 문서 수">병기 <b>{m.get("gloss", 0)}</b></span>')
+        rows.append(("동향", f'문서 <b>{m.get("df", 0)}</b>건 · <span title="등장한 서로 다른 달 수"><b>{m.get("months", 0)}</b>개월에 걸쳐 등장</span>'
+                             f' · 최근 12개월 <b>{rec_pct}%</b><span class="rec-bar"><i style="width:{rec_pct}%"></i></span>'
+                             f' · <span title="원문이 괄호로 뜻을 풀어 쓴 문서 수">뜻풀이 병기 <b>{m.get("gloss", 0)}</b>건</span>'))
     if e["source"] in ("pdf", "both"):
-        out.append(
-            f'<span title="PDF 코퍼스 문서 수">PDF 문서 <b>{m.get("pdf_df", 0)}</b></span>'
-            f'<span title="정의 섹션 등장 문서 수">정의섹션 <b>{m.get("pdf_gloss_df", 0)}</b></span>')
-    return f'<div class="term-metrics">{"".join(out)}</div>' if out else ""
+        rows.append(("PDF", f'문서 <b>{m.get("pdf_df", 0)}</b>건 · 정의 섹션 <b>{m.get("pdf_gloss_df", 0)}</b>건'))
+    if not rows:
+        return ""
+    return ('<div class="term-examples term-usage"><p class="ex-label">쓰임</p><dl>'
+            + "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in rows) + "</dl></div>")
 
 
 def ref_sup(cid, ns):
@@ -944,9 +957,6 @@ def card_html(e):
         more.append('<p class="section-label">PDF 원문 인용</p>' + pdf_quotes_html(e["pdf_definitions"]))
     more.append(examples_html(e.get("examples")))
     more.append(sibling_html(e))
-    if e.get("variants"):
-        more.append("".join(
-            f'<div class="term-variants">{k} 표기 · {html.escape(v)}</div>' for k, v in e["variants"]))
     more.append(metrics_html(e))
     more_s = "".join(x for x in more if x)
     more_label = []
