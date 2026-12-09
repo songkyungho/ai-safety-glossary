@@ -1497,7 +1497,15 @@ def index_page(data):
       ents.forEach(function (en) { rail.classList.toggle('in-list', en.boundingClientRect.top < window.innerHeight * 0.6); });
     }, { threshold: [0, 1] });
     io2.observe(ctl);
-    function railVis() { rail.classList.toggle('in-list', ctl.getBoundingClientRect().top < window.innerHeight * 0.6); }
+    // 넓은 화면: 목차는 머리띠와 겹치지 않게 용어 목록(01번 카드)이 시작하는 높이에서 시작하고, 내려가면 위쪽에 붙는다
+    var wide = window.matchMedia('(min-width: 1460px)');
+    function railTop() {
+      if (!wide.matches) { rail.style.top = ''; rail.style.maxHeight = ''; return; }
+      var t = Math.max(56, Math.round(list.getBoundingClientRect().top));
+      rail.style.top = t + 'px'; rail.style.maxHeight = 'calc(100vh - ' + (t + 16) + 'px)';
+    }
+    function railVis() { rail.classList.toggle('in-list', ctl.getBoundingClientRect().top < window.innerHeight * 0.6); railTop(); }
+    window.addEventListener('resize', railTop);
     window.addEventListener('scroll', railVis, { passive: true }); railVis();
   }
   // 카드 안 관계도: 펼칠 때 한 번만 그린다 (reveal·모두 펼치기·사용자 클릭 모두 toggle 이벤트로 온다)
