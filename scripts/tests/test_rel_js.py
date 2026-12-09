@@ -7,7 +7,7 @@
   1. docs/rel.js 가 `window.__REL__=<JSON>;` 꼴이고 JSON 으로 읽힌다.
   2. 관계 이웃이 있는 표제어(relmap.ego_layout 이 None 이 아닌 것) 모두 rel.js 의 t 에 있고,
      카드의 <div class="rel-mount" data-rel="…"> 와 1:1 로 맞는다. 쓰인 노드는 모두 n 에 있다.
-  3. docs/index.html 안에 카드별 <svg class="rel-ego"> 가 더는 없고, 맨 위 전체 지도(ovMap)는 남아 있다.
+  3. docs/index.html 안에 카드별 <svg class="rel-ego"> 가 더는 없고, 전체 지도(ovMap)는 docs/map.html 에 있다.
   4. (node 가 있으면) 페이지의 drawEgo(JS) 가 그린 SVG 와 relmap.ego_svg(파이썬) 가 같은지 —
      좌표는 rel.js 에서 소수 1자리로 줄였으므로 숫자는 0.11 안에서, 개행을 뺀 나머지 글자는 그대로 비교한다.
 """
@@ -72,7 +72,10 @@ def main():
     mounts = re.findall(r'<div class="rel-scroll rel-mount" data-rel="([^"]+)">', html)
     assert len(mounts) == len(set(mounts)) and set(mounts) == expect, "카드의 rel-mount 와 rel.js 가 다르다"
     assert not re.search(r'<svg class="rel-ego" viewBox="0 0 \d', html), "index.html 에 카드별 rel-ego SVG 가 남아 있다"
-    assert '<svg id="ovMap"' in html, "맨 위 전체 지도가 없다"
+    assert '<svg id="ovMap"' not in html, "전체 지도는 map.html 로 옮겼다 — index.html 에 남아 있다"
+    map_html = open(os.path.join(config.DOCS, "map.html"), encoding="utf-8").read()
+    assert '<svg id="ovMap"' in map_html, "map.html 에 전체 지도가 없다"
+    assert 'href="index.html#' in map_html and 'class="rel-n' in map_html, "지도의 용어 상자가 첫 화면 카드로 가지 않는다"
     assert '<script defer src="rel.js"></script>' in html and "window.drawEgo = function" in html
     print("rel.js %d개 관계도 · 노드 %d · index.html 카드 SVG 0개 · 전체 지도 유지 — OK"
           % (len(rel["t"]), len(rel["n"])))

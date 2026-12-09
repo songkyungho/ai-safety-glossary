@@ -20,8 +20,11 @@ SITE_KEY = "glossary"
 NAV_RIGHT = [
     ("about.html", "소개"),
 ]
-TAGLINES = {
-    "about.html": "구성과 표제어 원칙, 근거 자료",
+MAP_PAGE = "map.html"
+INDEX_BTN = (MAP_PAGE, "개념 지도")  # 첫 화면 머리띠의 금색 단추 — 다르게 보는 화면 하나
+HEAD_LINKS = {  # 하위 쪽 머리띠의 한 줄 — 설명 문장 대신 링크
+    MAP_PAGE: [("index.html", "전체 목록")],
+    "about.html": [("index.html", "전체 목록"), (MAP_PAGE, "개념 지도")],
 }
 
 _EMPHASIS_BOLD_RE = re.compile(r"\*\*(.+?)\*\*")
@@ -41,12 +44,12 @@ def omnibox_html() -> str:
 
 
 def page(title: str, current: str, body: str, *, css: str = "", head_count=None, extra_js: str = "") -> str:
-    """완성된 HTML 한 장. 첫 화면은 사이트 이름 + 표제어 수, 하위 페이지는 제목 + TAGLINES."""
+    """완성된 HTML 한 장. 첫 화면은 사이트 이름 + 금색 단추(개념 지도) + 표제어 수, 하위 쪽은 제목 + 링크 한 줄."""
     if current == "index.html":
         tagline = (f'AI 안전 관점으로 풀어 쓴 핵심 용어 <span id="headCount">{head_count or 0}</span>개.'
                    + chrome.byline_html())
     else:
-        tagline = html.escape(TAGLINES.get(current, ""))
-    # title_btn="": 하위 페이지의 "← AI 안전 용어집" 단추는 아직 쓰지 않는다 (None으로 바꾸면 알림판·연구처럼 붙는다)
+        tagline = '<span class="head-links">' + " · ".join(
+            f'<a href="{html.escape(h)}">{html.escape(l)}</a>' for h, l in HEAD_LINKS.get(current, [])) + "</span>"
     return chrome.page(SITE_KEY, current, title, body, css=css, js=extra_js, tagline_html=tagline,
-                       title_btn="", nav_right=NAV_RIGHT)
+                       title_btn=INDEX_BTN if current == "index.html" else "", nav_right=NAV_RIGHT)

@@ -668,6 +668,25 @@ details:not([open]).term-card .ribbon { display: none; }
     box-shadow: 0 4px 14px color-mix(in srgb, var(--ink) 25%, transparent);
   }
 }
+
+/* ───────── 2026-12 개편 — 다이제스트와 같은 기준 ─────────
+   카드는 사방 같은 테두리(왼쪽 색 띠 없음)·올렸을 때만 그림자. 색은 장(개념 지도의 섬 색)에만. */
+.term-card { border: var(--bw) solid var(--hairline); border-radius: var(--r-box); transition: box-shadow .15s; }
+details.term-card { margin-bottom: 8px; }
+.term-card:hover { box-shadow: 0 6px 20px color-mix(in srgb, var(--ink) 8%, transparent); }
+.card-sum { padding: 12px 18px; border-radius: var(--r-box); }
+.card-sum:hover { background: transparent; }
+.sum-head { font-size: var(--t-md); }
+.sum-en, .sum-lead { font-size: var(--t-sm); }
+details[open] > .card-sum .sum-head { font-size: var(--t-xl); }
+details[open] > .card-sum .sum-en { font-size: var(--t-md); }
+.filter-label, .result-line { font-size: var(--t-sm); }
+button.filter-chip { font-size: var(--t-xs); border-width: var(--bw); padding: 4px 12px; }
+button.filter-chip .n { font-size: var(--t-xs); }
+.bucket-head { font-size: var(--t-lg); color: var(--navy); border-bottom: 0; margin: 28px 0 10px; padding: 0; }
+/* 개념 지도 쪽(map.html) — 상자 없이 지도만 */
+.concept-maps { border: 0; padding: 0; background: transparent; }
+.map-head .map-hint { font-size: var(--t-sm); }
 """
 
 
@@ -1208,11 +1227,29 @@ def concept_maps_html(data):
         if not terms:
             continue
         tdata[c["no"]] = {"terms": terms}
-    return (f'<section class="concept-maps" aria-label="개념 지도">'
-            f'<div class="map-head"><h2>개념 지도</h2><span class="map-hint">장 이름표를 누르면 그 장이 확대되고, 다시 누르거나 빈 곳을 누르면 돌아옵니다.</span><button type="button" class="ov-toggle" id="ovToggle" aria-expanded="false">개념 지도 펼치기</button></div>'
+    # 지도의 용어 상자는 첫 화면의 그 카드로 간다(지도 쪽에는 목록이 없다)
+    svg = svg.replace('href="#', 'href="index.html#')
+    return (f'<section class="concept-maps mob-open" aria-label="개념 지도">'
+            f'<div class="map-head"><span class="map-hint">장 이름표를 누르면 그 장이 확대되고, 다시 누르거나 빈 곳을 누르면 돌아옵니다.</span></div>'
             f'<div class="rel-scroll ov-wrap">{svg}</div>'
             f'<script id="mapThemes" type="application/json">{chrome.safe_json(tdata)}</script>'
             f'</section>')
+
+
+def set_rel_ctx(data):
+    """관계도·개념 지도가 쓰는 용어 이름과 장 색."""
+    ents = data["entries"]
+    REL_CTX["nodes"] = {e["id"]: {"id": e["id"], "head": e["head"], "en": e["en"]} for e in ents}
+    REL_CTX["color"] = {e["id"]: e["color"] for e in ents}
+
+
+def map_page(data):
+    """개념 지도만 보여 주는 쪽(map.html) — 첫 화면 머리띠의 금색 단추로 온다. 지도 배치가 없으면 빈 문자열."""
+    set_rel_ctx(data)
+    body = concept_maps_html(data)
+    if not body:
+        return ""
+    return page("개념 지도", ui.MAP_PAGE, body, extra_js=OVERVIEW_JS)
 
 
 def rail_html(data):
@@ -1258,16 +1295,13 @@ def index_page(data):
     cat_label = {c["code"]: c["label"] for c in cats}
     legacy_path = os.path.join(config.DATA, "legacy_anchors.json")
     legacy = json.load(open(legacy_path, encoding="utf-8"))["map"] if os.path.exists(legacy_path) else {}
-    REL_CTX["nodes"] = {e["id"]: {"id": e["id"], "head": e["head"], "en": e["en"]} for e in ents}
-    REL_CTX["color"] = {e["id"]: e["color"] for e in ents}
+    set_rel_ctx(data)
     for e in ents:
         e["chapter_color"] = e["color"]
     cards = "".join(card_html(e) for e in ents)
-    maps_html = concept_maps_html(data)
     c = data.get("corpus") or {}
     corpus_note = html.escape("동향 코퍼스 {:,}건 기준".format(c["docs"])) if c.get("docs") else ""
-    body = f"""{maps_html}
-{ui.omnibox_html()}
+    body = f"""{ui.omnibox_html()}
 {LEGEND}
 <div id="listControls">
   <div class="filter-toolbar">
@@ -1473,14 +1507,7 @@ def index_page(data):
     tAll.dataset.open = open ? '1' : '';
     tAll.textContent = open ? '모두 접기' : '모두 펼치기';
   });
-  var ovT = document.getElementById('ovToggle');
-  if (ovT) ovT.addEventListener('click', function () {
-    var sec = ovT.closest('.concept-maps');
-    var open = sec.classList.toggle('mob-open');
-    ovT.setAttribute('aria-expanded', open ? 'true' : 'false');
-    ovT.textContent = open ? '접기' : '개념 지도 펼치기';
-  });
-  // 새로 고침은 늘 맨 위(개념 지도)에서 시작한다. 공유 링크(#용어)로 처음 들어올 때만 그 카드로 간다
+  // 새로 고침은 늘 맨 위에서 시작한다. 공유 링크(#용어)로 처음 들어올 때만 그 카드로 간다
   var navType = (performance.getEntriesByType && performance.getEntriesByType('navigation')[0] || {}).type;
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   if (navType === 'reload' && location.hash) history.replaceState(null, '', location.pathname + location.search);
@@ -1491,7 +1518,7 @@ def index_page(data):
   window.addEventListener('load', function () { setTimeout(onHash, 0); });
 })();
 </script>"""
-    js = js + EGO_JS + OVERVIEW_JS + '<script defer src="rel.js"></script>'
+    js = js + EGO_JS + '<script defer src="rel.js"></script>'
     js = (js.replace("__CH__", chrome.safe_json(ch_meta))
             .replace("__CAT__", chrome.safe_json(cat_label))
             .replace("__LEGACY__", chrome.safe_json(legacy)))
@@ -1618,10 +1645,15 @@ def main():
     data = json.load(open(path, encoding="utf-8"))
     os.makedirs(config.DOCS, exist_ok=True)
     favicon.write_files("glossary", config.DOCS)  # 탭 아이콘(PNG는 Safari용)
-    for name, fn in (("index.html", index_page), ("about.html", about_page)):
+    for name, fn in (("index.html", index_page), (ui.MAP_PAGE, map_page), ("about.html", about_page)):
         p = os.path.join(config.DOCS, name)
+        out = fn(data)
+        if not out:  # 지도 배치(data/overview_layout.json)가 없으면 지도 쪽을 두지 않는다
+            if os.path.exists(p):
+                os.remove(p)
+            continue
         with open(p, "w", encoding="utf-8") as f:
-            f.write(fn(data))
+            f.write(out)
         print("-> %s (%.1f KB)" % (p, os.path.getsize(p) / 1024))
     p = os.path.join(config.DOCS, "rel.js")
     with open(p, "w", encoding="utf-8") as f:
