@@ -348,7 +348,6 @@ ul.def-points li, .term-fw li {
   display: grid; grid-template-columns: 7.5em 1fr; gap: 10px;
   padding: 7px 0; border-bottom: 1px dashed var(--gridline);
 }
-.fw-row:last-child { border-bottom: 0; }
 .fw-org { font-size: var(--t-sm); font-weight: 700; color: var(--ink); line-height: 1.4; }
 .fw-org span { display: block; font-weight: 500; font-size: var(--t-xs); color: var(--text-muted); }
 a.ref-sup {
