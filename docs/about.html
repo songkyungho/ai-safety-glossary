@@ -312,6 +312,13 @@ button.filter-chip.active .n {
   overflow: hidden;
 }
 .rec-bar i { display: block; height: 100%; background: var(--gold); }
+.term-usage dl {
+  display: grid; grid-template-columns: 5.5em 1fr; gap: 3px 10px; margin: 4px 0 0;
+  font-size: var(--t-sm); color: var(--text-secondary); font-variant-numeric: tabular-nums;
+}
+.term-usage dt { color: var(--text-muted); }
+.term-usage dd { margin: 0; }
+.term-usage b { color: var(--ink); font-weight: 650; }
 .term-variants {
   margin-top: 7px; font-size: var(--t-xs); color: var(--text-muted);
   letter-spacing: -0.01em;
@@ -500,7 +507,7 @@ details.term-more {
   margin-top: 10px; border-top: 1px solid var(--gridline); padding-top: 8px;
 }
 details.term-more summary {
-  cursor: pointer; font-size: var(--t-xs); font-weight: 700; color: var(--text-muted);
+  cursor: pointer; font-size: var(--t-sm); font-weight: 700; color: var(--text-secondary);
   letter-spacing: -0.02em;
 }
 details.term-more summary:hover { color: var(--ink); }
