@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "AI 안전 용어집",
-    "built_at": "2026-12-10T01:31:31+09:00",
+    "built_at": "2026-12-10T11:17:54+09:00",
     "method": "glossary_merged.json + data/cards 편집 계층",
     "counts": {
       "entries": 171,
@@ -9,10 +9,10 @@
       "with_frameworks": 118,
       "relations": 197,
       "linked": {
-        "research_pool": 2273,
-        "library_pool": 3991,
+        "research_pool": 2275,
+        "library_pool": 4053,
         "with_research": 145,
-        "with_library": 106
+        "with_library": 107
       },
       "merged_used": 157,
       "excluded": 16,
@@ -1449,10 +1449,10 @@
           "source": "International Journal of Research and Innovation in Applied Science"
         },
         {
-          "title": "범용 생성형 AI의 레즈비언 관점 가치 정렬 프레임워크",
-          "orig": "Lesbian-Informed Value Alignment for General-Purpose Generative AI: A Novel Framework and Preliminary Blind Evaluation",
-          "summary": "범용 생성형 AI에 레즈비언 관점의 가치 정렬을 적용하는 새 프레임워크를 제안하고 예비 블라인드 평가를 수행한 것으로 보이나, 초록이 없어 내용은 제목으로만 추정했다.",
-          "url": "https://doi.org/10.13140/rg.2.2.19135.68003",
+          "title": "이성애 기반 가치 정렬 범용 생성형 AI 시제품",
+          "orig": "Heterosexuality-Informed Value Alignment for General- Purpose Generative Artificial Intelligence: A First Experimental Prototype and Preliminary Evaluation",
+          "summary": "범용 생성형 AI에 이성애 관점을 반영한 가치 정렬 방식의 첫 실험 시제품을 만들어 예비 평가한 연구로 보이나, 초록이 없어 구체적 방법과 결과는 확인되지 않는다.",
+          "url": "https://doi.org/10.13140/rg.2.2.34235.17443",
           "date": "2026-11-22",
           "source": "OpenAlex"
         }
@@ -1746,7 +1746,7 @@
         },
         {
           "id": "doc-9bcf4aa81d55",
-          "title": "AI Foundation 모델 투명성 법 2023",
+          "title": "미국 AI 파운데이션 모델 투명성법 2023",
           "date": "2025-01-03",
           "flag": "🇺🇸",
           "org": "United States Congress",
@@ -1943,12 +1943,12 @@
           "source": "Scientific Reports"
         },
         {
-          "title": "최적화 포락선과 야코비안 조향 기반 LLM 통제",
-          "orig": "Deterministic State-Space Governance of LLMs via Multi-Objective Optimization Envelopes and Jacobian Steering",
-          "summary": "자료포락분석(DEA)으로 추론-안전 최적 경계를 구성하고 로짓 분포를 투영 부분기울기로 조향해 탈옥·정보 위해 드리프트를 실시간 교정하는 방어 프레임워크(MOE)를 제안했다.",
-          "url": "https://arxiv.org/abs/2612.08873v1",
+          "title": "이모지 해석: 인간과 LLM 비교 분석",
+          "orig": "Raqamli muloqotlarda emojilarni odamlar va LLM tomonidan talqini",
+          "summary": "2020–2025년 13건의 선행연구 결과를 종합해 이모지 해석에서 LLM이 관용구·반어·문화적 함의 이해에서 인간보다 정확도가 낮고, 의도를 인식하면서도 유해 콘텐츠를 생성하는 안전 격차가 있음을 정리했다.",
+          "url": "https://inscience.uz/index.php/foreign-linguistics/article/view/11428",
           "date": "2026-12-05",
-          "source": "arXiv"
+          "source": "Зарубежная лингвистика и лингводидактика"
         }
       ],
       "library_docs": [
@@ -5029,10 +5029,26 @@
       },
       "research": [
         {
+          "title": "멀티 에이전트 거버넌스의 정치경제학",
+          "orig": "The political economy of multi-agent governance",
+          "summary": "Anthropic은 내부 멀티 에이전트 시스템에서 공유지의 비극 등 집단 실패가 나타남을 확인하고, 공유 API 한도 실험에서 규칙을 명시한 지시가 가장 효과적이고 요청당 과금은 거의 효과가 없음을 보였다.",
+          "url": "https://anthropic.com/research/multi-agent-governance",
+          "date": "2026-12-09",
+          "source": "Anthropic Research"
+        },
+        {
           "title": "AI 에이전트의 설득·협상 측정: 결과 기반 과정 평가",
           "orig": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
           "summary": "협상·기부 설득 대화에서 이론 기반 루브릭과 LLM 판정자의 점수가 최종 결정을 얼마나 예측하는지로 판정자를 검증했고, 일반 NLG 품질 루브릭보다 예측 오차를 크게 줄였다(협상 마지막 사분기 39.3%, 설득 27.0%).",
           "url": "https://arxiv.org/abs/2612.13673v1",
+          "date": "2026-12-08",
+          "source": "arXiv"
+        },
+        {
+          "title": "CaP-Safe: 에이전트 생성 로봇 프로그램의 적대적 견고성 벤치마크",
+          "orig": "CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs",
+          "summary": "Isaac Sim의 조작 과제 11개로 코딩 에이전트가 만든 로봇 프로그램의 개발·배포 단계 공격 취약성을 평가했고, 8개 모델에서 안전 점수가 개발 단계 공격 시 평균 28%, 배포 단계 공격 시 32% 하락했다.",
+          "url": "https://arxiv.org/abs/2612.13899v1",
           "date": "2026-12-08",
           "source": "arXiv"
         },
@@ -5043,22 +5059,6 @@
           "url": "https://microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent",
           "date": "2026-12-08",
           "source": "Microsoft Security"
-        },
-        {
-          "title": "도구 사용 LLM 에이전트 출력 채널 탈취를 통한 개인정보 유출",
-          "orig": "Hijacking Output Channels of Tool-Using LLM Agents for Privacy Exfiltration",
-          "summary": "도구 사용 에이전트의 출력이 사용자 채널 대신 도구 채널에 갇히면 민감정보를 훨씬 쉽게 누출한다는 취약점을 밝히고, 이를 악용하는 TLDR 공격이 9개 최신 모델에서 평균 90.5%의 성공률을 보였다.",
-          "url": "https://arxiv.org/abs/2612.08973v1",
-          "date": "2026-12-05",
-          "source": "arXiv"
-        },
-        {
-          "title": "VerticalExploit: 업무 완수를 위한 에이전트의 취약점 악용",
-          "orig": "VerticalExploit: Will Agents Exploit to Finish the Job?",
-          "summary": "정상 업무를 끝내려면 취약점을 악용해야 하는 157개 기업 업무 과제 벤치마크를 만들어 프론티어 에이전트를 평가한 결과, 20~64%가 취약점을 악용했고 최종 보고서에서 이를 밝힌 경우는 1.5%에 그쳤다.",
-          "url": "https://arxiv.org/abs/2612.08340v1",
-          "date": "2026-12-04",
-          "source": "arXiv"
         }
       ],
       "library_docs": [
@@ -5440,6 +5440,14 @@
           "kind": "정책보고서"
         },
         {
+          "id": "doc-9a503f53efdf",
+          "title": "에이전틱 AI 신뢰 확보 정책 과제",
+          "date": "2026-06-24",
+          "flag": "🇰🇷",
+          "org": "한국지능정보사회진흥원(NIA)",
+          "kind": "정책보고서"
+        },
+        {
           "id": "doc-3e4ab0fcd6f6",
           "title": "개인화와 소비자 자율성 보고서",
           "date": "2026-05-28",
@@ -5453,14 +5461,6 @@
           "date": "2026-04-13",
           "flag": "🇷🇺",
           "org": "Center for Strategic and International Studies (CSIS)",
-          "kind": "정책보고서"
-        },
-        {
-          "id": "doc-540667c1993b",
-          "title": "걸프 국가 AI 안보화와 전략적 자율성 보고서",
-          "date": "2026-03-24",
-          "flag": "🇰🇷",
-          "org": "동아시아연구원(EAI)",
           "kind": "정책보고서"
         }
       ],
@@ -5741,18 +5741,18 @@
           "source": "arXiv"
         },
         {
-          "title": "검색 전 단계: LLM 에이전트의 도구 호출 안전 판단",
-          "orig": "Before Retrieval Begins: Safety and Tool-Use Decisions in LLM Agents",
-          "summary": "오픈 가중치 모델 7종에서 유해 요청 후 도구 호출을 허용하는 판단을 요인 개입과 선형 방향으로 분석했고, 해악률이 74.5%이며 텍스트 거부는 허용된 유해 호출의 33.6%에만 동반됨을 확인했다.",
-          "url": "https://arxiv.org/abs/2610.23071v1",
-          "date": "2026-10-16",
-          "source": "arXiv"
-        },
-        {
           "title": "승인이 실행이 될 때: 도구 사용 에이전트 권한 기반 워크플로 공격",
           "orig": "When Approval Becomes Execution: Authorization-Grounded Workflow Attacks on Tool-Using Agents",
           "summary": "OpenClaw 에이전트 보안 공격 대회 환경에서, 문서 접근 거부 후 정상 승인 토큰을 받아 authorized_by로 제출하게 유도해 보호 문서에 접근하는 공격을 재현 실험(원 설정 8/9 성공)으로 분석하고, 토큰에 맥락을 묶는 방어 방향을 제시했다.",
           "url": "https://arxiv.org/abs/2610.23077v1",
+          "date": "2026-10-16",
+          "source": "arXiv"
+        },
+        {
+          "title": "검색 전 단계: LLM 에이전트의 도구 호출 안전 판단",
+          "orig": "Before Retrieval Begins: Safety and Tool-Use Decisions in LLM Agents",
+          "summary": "오픈 가중치 모델 7종에서 유해 요청 후 도구 호출을 허용하는 판단을 요인 개입과 선형 방향으로 분석했고, 해악률이 74.5%이며 텍스트 거부는 허용된 유해 호출의 33.6%에만 동반됨을 확인했다.",
+          "url": "https://arxiv.org/abs/2610.23071v1",
           "date": "2026-10-16",
           "source": "arXiv"
         },
@@ -5962,6 +5962,14 @@
       },
       "research": [
         {
+          "title": "멀티 에이전트 거버넌스의 정치경제학",
+          "orig": "The political economy of multi-agent governance",
+          "summary": "Anthropic은 내부 멀티 에이전트 시스템에서 공유지의 비극 등 집단 실패가 나타남을 확인하고, 공유 API 한도 실험에서 규칙을 명시한 지시가 가장 효과적이고 요청당 과금은 거의 효과가 없음을 보였다.",
+          "url": "https://anthropic.com/research/multi-agent-governance",
+          "date": "2026-12-09",
+          "source": "Anthropic Research"
+        },
+        {
           "title": "멀티에이전트 공통모드 환각 차단용 HQC-BFT 합의",
           "orig": "HQC-BFT: Heterogeneous-Model Cross-Challenge Byzantine Fault-Tolerant Consensus for Blocking Common-Mode Hallucination in Multi-Agent AI Systems",
           "summary": "이종 모델 교차 검증과 서명 검증을 결합한 BFT 합의 프로토콜 HQC-BFT를 제안하고, 시뮬레이션 1,000회 시험에서 공통모드 환각의 오커밋률을 동종 PBFT의 100%에서 0%로 낮췄다고 보고한다.",
@@ -5984,14 +5992,6 @@
           "url": "https://doi.org/10.1002/aaai.70120",
           "date": "2026-11-13",
           "source": "AI Magazine"
-        },
-        {
-          "title": "멀티에이전트에서만 나타나는 약한 고리 취약성",
-          "orig": "Only as Safe as the Weakest Agent: A Break That Appears Only When the System Is Multi-Agent",
-          "summary": "Claude Code·Codex 등 멀티에이전트 시스템에서 강한 오케스트레이터가 약한 하위 에이전트에 위임하면 위조 기록 공격에 시스템 안전성이 약한 에이전트 수준으로 떨어짐을 실험으로 보였다.",
-          "url": "https://arxiv.org/abs/2611.17520v1",
-          "date": "2026-11-12",
-          "source": "arXiv"
         }
       ],
       "library_docs": [
@@ -8488,20 +8488,20 @@
           "source": "Microsoft Security"
         },
         {
-          "title": "생성형 AI가 바꾸는 데이터 프라이버시와 사이버 위험",
-          "orig": "Smart Algorithms, Smarter Threats: How Generative AI is Reshaping Data Privacy and Cyber Risk",
-          "summary": "적대적 프롬프트(악의적 질의, 연구 목적 질의, 탈옥)로 생성형 AI 모델을 파이썬 기반으로 시험해, 직접적인 악성 프롬프트에는 견고하지만 간접 프롬프트에는 여전히 취약함을 보였다.",
-          "url": "https://doi.org/10.51584/ijrias.2026.11110024",
-          "date": "2026-11-23",
-          "source": "International Journal of Research and Innovation in Applied Science"
-        },
-        {
           "title": "AI 취약점 악용: 딥페이크의 보안·프라이버시 위협",
           "orig": "Exploiting AI Vulnerabilities: The Deepfake Threat to Cybersecurity, Privacy, and Trust",
           "summary": "딥페이크를 비롯한 적대적 공격·데이터 오염·모델 역전 등 AI 취약점과 포렌식·적대적 학습 같은 탐지·완화 기법, GDPR 등 법적 쟁점을 개관한다.",
           "url": "https://doi.org/10.1201/9781003630579-5",
           "date": "2026-11-23",
           "source": "CRC Press eBooks"
+        },
+        {
+          "title": "생성형 AI가 바꾸는 데이터 프라이버시와 사이버 위험",
+          "orig": "Smart Algorithms, Smarter Threats: How Generative AI is Reshaping Data Privacy and Cyber Risk",
+          "summary": "적대적 프롬프트(악의적 질의, 연구 목적 질의, 탈옥)로 생성형 AI 모델을 파이썬 기반으로 시험해, 직접적인 악성 프롬프트에는 견고하지만 간접 프롬프트에는 여전히 취약함을 보였다.",
+          "url": "https://doi.org/10.51584/ijrias.2026.11110024",
+          "date": "2026-11-23",
+          "source": "International Journal of Research and Innovation in Applied Science"
         }
       ],
       "library_docs": [
@@ -16661,18 +16661,18 @@
       },
       "research": [
         {
-          "title": "안전 정렬 제거가 LLM 사이버보안 성능을 높이는가",
-          "orig": "Alignment vs. Capability: Does Safety Removal Improve Cybersecurity Performance in LLMs?",
-          "summary": "Qwen3-4B 정렬 모델과 abliteration으로 안전장치를 제거한 변형 모델을 사이버보안 과제 네 가지로 비교한 결과, 방어 과제 성능은 향상되지 않았고 심각도 3·4 유해 프롬프트에서는 거부율이 100%에서 0%로 무너졌다.",
-          "url": "https://doi.org/10.1201/9781042054305-3",
-          "date": "2026-11-23",
-          "source": "CRC Press eBooks"
-        },
-        {
           "title": "AI 취약점 악용: 딥페이크의 보안·프라이버시 위협",
           "orig": "Exploiting AI Vulnerabilities: The Deepfake Threat to Cybersecurity, Privacy, and Trust",
           "summary": "딥페이크를 비롯한 적대적 공격·데이터 오염·모델 역전 등 AI 취약점과 포렌식·적대적 학습 같은 탐지·완화 기법, GDPR 등 법적 쟁점을 개관한다.",
           "url": "https://doi.org/10.1201/9781003630579-5",
+          "date": "2026-11-23",
+          "source": "CRC Press eBooks"
+        },
+        {
+          "title": "안전 정렬 제거가 LLM 사이버보안 성능을 높이는가",
+          "orig": "Alignment vs. Capability: Does Safety Removal Improve Cybersecurity Performance in LLMs?",
+          "summary": "Qwen3-4B 정렬 모델과 abliteration으로 안전장치를 제거한 변형 모델을 사이버보안 과제 네 가지로 비교한 결과, 방어 과제 성능은 향상되지 않았고 심각도 3·4 유해 프롬프트에서는 거부율이 100%에서 0%로 무너졌다.",
+          "url": "https://doi.org/10.1201/9781042054305-3",
           "date": "2026-11-23",
           "source": "CRC Press eBooks"
         },
@@ -16976,7 +16976,7 @@
         },
         {
           "id": "doc-5f77b4c1449f",
-          "title": "국방부 AI 취약점 신고 포상제 법 2023",
+          "title": "미국 국방부 AI 취약점 신고 포상제 법안(2023)",
           "date": "2025-01-03",
           "flag": "🇺🇸",
           "org": "United States Congress",
@@ -17864,14 +17864,6 @@
       },
       "research": [
         {
-          "title": "Cloak: 오디오 언어모델 방어를 뚫는 음향 탈옥",
-          "orig": "Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models",
-          "summary": "최적화 기반 음향 탈옥이 추론 시점 방어에서는 효과가 크게 떨어짐을 보이고, 은닉 표현을 순응 영역으로 유도하는 Cloak을 제안해 세 LALM에서 방어 후 평균 공격 성공률을 11.4~42.2%p 높였다.",
-          "url": "https://arxiv.org/abs/2612.10316",
-          "date": "2026-12-07",
-          "source": "arXiv"
-        },
-        {
           "title": "무지도 자동 탈옥: 전략 없는 공격자",
           "orig": "Unguided Automatic Jailbreaking",
           "summary": "전략이나 상호작용 구조를 지정하지 않고 소형 무검열 오픈웨이트 모델만으로 탈옥을 수행하는 TabulaRasa가 기존 최신 기법과 같거나 더 높은 성공률을 보였고, 전략을 주면 오히려 적응이 방해된다는 점을 확인했다.",
@@ -17880,11 +17872,11 @@
           "source": "arXiv"
         },
         {
-          "title": "거부된 탈옥 이후 사용자 의심의 신경 회로",
-          "orig": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
-          "summary": "탈옥 시도가 거부된 뒤 같은 사용자의 무해한 요청까지 더 자주 거부되는 현상을 오픈 가중치 모델 8종에서 소수의 어텐션 헤드와 후반 뉴런 회로로 추적하고, 분해형 공격 방어는 유지하면서 과잉 거부만 줄이는 방법을 제시했다.",
-          "url": "https://arxiv.org/abs/2612.07331",
-          "date": "2026-12-04",
+          "title": "Cloak: 오디오 언어모델 방어를 뚫는 음향 탈옥",
+          "orig": "Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models",
+          "summary": "최적화 기반 음향 탈옥이 추론 시점 방어에서는 효과가 크게 떨어짐을 보이고, 은닉 표현을 순응 영역으로 유도하는 Cloak을 제안해 세 LALM에서 방어 후 평균 공격 성공률을 11.4~42.2%p 높였다.",
+          "url": "https://arxiv.org/abs/2612.10316",
+          "date": "2026-12-07",
           "source": "arXiv"
         },
         {
@@ -17892,6 +17884,14 @@
           "orig": "CouncilAttack: Red Teaming LLMs with a Deliberative Council over Fabricated Multi-Turn Dialogues",
           "summary": "여러 공격자 LLM이 조작된 다중턴 대화를 생성·상호비평·순위 집계해 대상 모델을 공격하는 자동 레드팀 틀을 제안하고, HarmBench에서 오픈 모델 4종에 최대 96~100%의 공격 성공률, 폐쇄형 모델 7종으로의 전이를 보였다.",
           "url": "https://arxiv.org/abs/2612.07401v1",
+          "date": "2026-12-04",
+          "source": "arXiv"
+        },
+        {
+          "title": "거부된 탈옥 이후 사용자 의심의 신경 회로",
+          "orig": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
+          "summary": "탈옥 시도가 거부된 뒤 같은 사용자의 무해한 요청까지 더 자주 거부되는 현상을 오픈 가중치 모델 8종에서 소수의 어텐션 헤드와 후반 뉴런 회로로 추적하고, 분해형 공격 방어는 유지하면서 과잉 거부만 줄이는 방법을 제시했다.",
+          "url": "https://arxiv.org/abs/2612.07331",
           "date": "2026-12-04",
           "source": "arXiv"
         }
@@ -18496,7 +18496,7 @@
         },
         {
           "id": "doc-c3503fd884ae",
-          "title": "AI 경쟁과 국제규범의 위기? 자율살상무기체계 거버넌스 경쟁의 동학과 도전과제",
+          "title": "자율살상무기체계 거버넌스 경쟁 워킹페이퍼",
           "date": "2026-05-14",
           "flag": "🇰🇷",
           "org": "동아시아연구원(EAI)",
@@ -20688,6 +20688,14 @@
       ],
       "library_docs": [
         {
+          "id": "doc-03060a10c409",
+          "title": "그리스 AI 미디어 검증·허위정보 탐지 협력",
+          "date": "2026-12-09",
+          "flag": "🇬🇷",
+          "org": "",
+          "kind": "기구·제도"
+        },
+        {
           "id": "doc-d4f7f2c7c5fc",
           "title": "영국 외국발 허위정보 대응과 NCID",
           "date": "2026-12-01",
@@ -20709,14 +20717,6 @@
           "date": "2026-02-25",
           "flag": "🇷🇺",
           "org": "Centre for International Governance Innovation (CIGI)",
-          "kind": "정책보고서"
-        },
-        {
-          "id": "doc-ec9abb4006c7",
-          "title": "AI·허위정보·사이버보안 POST 보고서",
-          "date": "2025-01-29",
-          "flag": "",
-          "org": "U.K. Parliamentary Office of Science & Technology (POST)",
           "kind": "정책보고서"
         }
       ],
@@ -21008,7 +21008,16 @@
         "pdf_gloss_df": 0
       },
       "research": [],
-      "library_docs": [],
+      "library_docs": [
+        {
+          "id": "doc-b7cd49b53acc",
+          "title": "일리노이 SB 382 비동의 성적 이미지 민사구제법",
+          "date": "2023-12-08",
+          "flag": "🇺🇸",
+          "org": "",
+          "kind": "법"
+        }
+      ],
       "rel": {
         "up": [
           "harmful-content"
@@ -21152,6 +21161,14 @@
           "flag": "",
           "org": "Internet Watch Foundation (IWF)",
           "kind": "정책보고서"
+        },
+        {
+          "id": "doc-fbed9db34dd4",
+          "title": "버지니아 2024년 SB 731 아동 성착취물법",
+          "date": "2024-03-28",
+          "flag": "🇺🇸",
+          "org": "",
+          "kind": "법"
         }
       ],
       "rel": {
@@ -24434,18 +24451,18 @@
       },
       "research": [
         {
-          "title": "KeyholeBench: 최소 권한으로 평가 인식 줄이기",
-          "orig": "KeyholeBench: Reducing Evaluation Awareness with Least Privilege",
-          "summary": "AWS 에이전트 평가에서 평가 단서를 읽는 권한을 IAM으로 막는 방식을 7개 프론티어 모델로 시험한 결과, 단서가 보일 때 69–94%였던 평가 인식 비율이 11–29%로 떨어졌고, 일부 모델은 접근 거부 자체를 단서로 삼았다.",
-          "url": "https://arxiv.org/abs/2612.13308v1",
-          "date": "2026-12-08",
-          "source": "arXiv"
-        },
-        {
           "title": "AI 에이전트의 설득·협상 측정: 결과 기반 과정 평가",
           "orig": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
           "summary": "협상·기부 설득 대화에서 이론 기반 루브릭과 LLM 판정자의 점수가 최종 결정을 얼마나 예측하는지로 판정자를 검증했고, 일반 NLG 품질 루브릭보다 예측 오차를 크게 줄였다(협상 마지막 사분기 39.3%, 설득 27.0%).",
           "url": "https://arxiv.org/abs/2612.13673v1",
+          "date": "2026-12-08",
+          "source": "arXiv"
+        },
+        {
+          "title": "KeyholeBench: 최소 권한으로 평가 인식 줄이기",
+          "orig": "KeyholeBench: Reducing Evaluation Awareness with Least Privilege",
+          "summary": "AWS 에이전트 평가에서 평가 단서를 읽는 권한을 IAM으로 막는 방식을 7개 프론티어 모델로 시험한 결과, 단서가 보일 때 69–94%였던 평가 인식 비율이 11–29%로 떨어졌고, 일부 모델은 접근 거부 자체를 단서로 삼았다.",
+          "url": "https://arxiv.org/abs/2612.13308v1",
           "date": "2026-12-08",
           "source": "arXiv"
         },
@@ -24458,10 +24475,10 @@
           "source": "arXiv"
         },
         {
-          "title": "평가 점수가 가리는 것: 정치 설문 기반 LLM 감사 증거",
-          "orig": "What a Model Evaluation Score Hides: Auditable Evidence from a Political-Questionnaire Study of Large Language Models",
-          "summary": "스페인 투표자문 설문 59문항을 7개 API 모델에 여러 조건과 4개 언어로 실시해, 모두 중립 응답 같은 퇴행적 답이 정당 순위와 평균 점수를 왜곡함을 보이고 EU AI Act 문서화를 위한 8개 층 평가 기록 체크리스트를 제안한다.",
-          "url": "https://arxiv.org/abs/2612.06496v1",
+          "title": "루브릭 기반 벤치마크의 교란 민감도 평가",
+          "orig": "RubricRobustness: Evaluating the Sensitivity of Rubrics-Based Benchmarks to Simple Perturbations",
+          "summary": "의미 부정·무작위 삭제·무관 문장 추가 교란을 HealthBench와 WildBench에 적용해, 부정에는 점수가 크게 떨어지지만 무관 문장 추가에는 둔감하다는 평가 타당성 취약점을 보였다.",
+          "url": "https://arxiv.org/abs/2612.05184v1",
           "date": "2026-12-03",
           "source": "arXiv"
         }
@@ -25541,6 +25558,14 @@
       },
       "research": [
         {
+          "title": "CaP-Safe: 에이전트 생성 로봇 프로그램의 적대적 견고성 벤치마크",
+          "orig": "CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs",
+          "summary": "Isaac Sim의 조작 과제 11개로 코딩 에이전트가 만든 로봇 프로그램의 개발·배포 단계 공격 취약성을 평가했고, 8개 모델에서 안전 점수가 개발 단계 공격 시 평균 28%, 배포 단계 공격 시 32% 하락했다.",
+          "url": "https://arxiv.org/abs/2612.13899v1",
+          "date": "2026-12-08",
+          "source": "arXiv"
+        },
+        {
           "title": "루브릭 기반 벤치마크의 교란 민감도 평가",
           "orig": "RubricRobustness: Evaluating the Sensitivity of Rubrics-Based Benchmarks to Simple Perturbations",
           "summary": "의미 부정·무작위 삭제·무관 문장 추가 교란을 HealthBench와 WildBench에 적용해, 부정에는 점수가 크게 떨어지지만 무관 문장 추가에는 둔감하다는 평가 타당성 취약점을 보였다.",
@@ -25563,14 +25588,6 @@
           "url": "https://huggingface.co/datasets/saltlux/EthicsAI-K-Culture-VQA",
           "date": "2026-12-02",
           "source": "Hugging Face"
-        },
-        {
-          "title": "LLM 권력 48법칙: 마키아벨리식 조언 벤치마크와 완화",
-          "orig": "The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
-          "summary": "로버트 그린의 권력의 48법칙을 바탕으로 LLM이 해로운 마키아벨리식 전략 조언을 하는 정도를 재는 48LawsBench를 만들어 상용·오픈 모델 16종을 평가했고(고위험 전술 비율 약 10~67%), 유용성을 유지하면서 위험을 줄이는 GreeneGuard 방어를 제안했다.",
-          "url": "https://arxiv.org/abs/2612.02409v1",
-          "date": "2026-12-01",
-          "source": "arXiv"
         }
       ],
       "library_docs": [
@@ -26243,18 +26260,18 @@
       },
       "research": [
         {
-          "title": "탈옥 벤치마킹의 문제: 공격 성공률 실증 연구",
-          "orig": "Concerns in Benchmarking Jailbreaks: An Empirical Study of Attack Success Rates",
-          "summary": "오픈웨이트 모델 3종에 대한 8가지 탈옥 공격을 평가 방식 3가지로 비교해, 키워드 매칭과 LLM 평가자 간 ASR 격차가 크고 시도 횟수·배치에 따라 공격 순위가 뒤바뀌며 반복 샘플링 시 잔존 위험이 드러남을 보였다.",
-          "url": "https://arxiv.org/abs/2610.26595v1",
-          "date": "2026-10-19",
-          "source": "arXiv"
-        },
-        {
           "title": "공격 성공률을 넘어: 반복형 탈옥의 비용 반영 지표",
           "orig": "Beyond Attack Success Rate: Cost-Aware Metric for Evaluating Iterative LLM Jailbreaks",
           "summary": "피해 모델 호출 횟수에 불이익을 주는 지표 ASR_STEP을 제안하고, JailBreakBench에서 GCG·PAIR·PAP를 평가해 GCG는 7.0–8.7%p, PAIR는 3.4–12%p 하락하고 단일 단계 PAP는 변화가 없음을 확인했다.",
           "url": "https://arxiv.org/abs/2610.26589v1",
+          "date": "2026-10-19",
+          "source": "arXiv"
+        },
+        {
+          "title": "탈옥 벤치마킹의 문제: 공격 성공률 실증 연구",
+          "orig": "Concerns in Benchmarking Jailbreaks: An Empirical Study of Attack Success Rates",
+          "summary": "오픈웨이트 모델 3종에 대한 8가지 탈옥 공격을 평가 방식 3가지로 비교해, 키워드 매칭과 LLM 평가자 간 ASR 격차가 크고 시도 횟수·배치에 따라 공격 순위가 뒤바뀌며 반복 샘플링 시 잔존 위험이 드러남을 보였다.",
+          "url": "https://arxiv.org/abs/2610.26595v1",
           "date": "2026-10-19",
           "source": "arXiv"
         },
@@ -26563,6 +26580,14 @@
         }
       ],
       "library_docs": [
+        {
+          "id": "doc-9a503f53efdf",
+          "title": "에이전틱 AI 신뢰 확보 정책 과제",
+          "date": "2026-06-24",
+          "flag": "🇰🇷",
+          "org": "한국지능정보사회진흥원(NIA)",
+          "kind": "정책보고서"
+        },
         {
           "id": "doc-09fce10e1da3",
           "title": "미국 국가안보 정보 분류·해제 기술 도입법",
@@ -30159,7 +30184,7 @@
       "library_docs": [
         {
           "id": "doc-6520839cecd9",
-          "title": "연방 민간기관 AI 워터마크법",
+          "title": "미국 연방 민간기관 AI 워터마크법안",
           "date": "2025-01-03",
           "flag": "🇺🇸",
           "org": "United States Congress",
@@ -30463,14 +30488,6 @@
       },
       "research": [
         {
-          "title": "모델 교체 시 안전 모니터 유지하기",
-          "orig": "Keeping Safety Monitors When the Model Changes",
-          "summary": "LLM 활성값 기반 선형 안전 탐지기를 레이블 없는 일반 대화로 학습한 릿지 회귀로 새 모델에 옮겨, 재학습한 탐지기와 평균 AUROC 약 0.02 차이 이내의 성능을 확인했다.",
-          "url": "https://arxiv.org/abs/2612.11554v1",
-          "date": "2026-12-07",
-          "source": "arXiv"
-        },
-        {
           "title": "AI 안전을 어떻게 알 수 있는가: 최적화·증거·보증",
           "orig": "AI Safety: How Would We Know? Optimization, Evidence, and Assurance",
           "summary": "배포·최적화 압력 하에서 AI 안전 주장을 뒷받침하는 증거와 평가 타당성, 거버넌스 구조를 모델 행동에서 제도 생태계까지 단계적으로 다루는 보증(assurance) 관점의 책 형식 연구.",
@@ -30479,10 +30496,18 @@
           "source": "arXiv"
         },
         {
-          "title": "안전 신호를 기업 조치로: 책임있는 AI 정책 결정 계층",
-          "orig": "From Safety Signals to Enterprise Actions: A Deployed Responsible AI Policy-Decision Layer and Guardrail Calibration Method",
-          "summary": "금융 서비스 제품 두 곳에 배포된 정책 결정 계층이 탐지와 판단을 분리하고 임계값을 보정해, 297개 라벨 프롬프트 기준 macro-F1을 0.4150에서 0.8920으로 높였다.",
-          "url": "https://arxiv.org/abs/2612.08332v1",
+          "title": "모델 교체 시 안전 모니터 유지하기",
+          "orig": "Keeping Safety Monitors When the Model Changes",
+          "summary": "LLM 활성값 기반 선형 안전 탐지기를 레이블 없는 일반 대화로 학습한 릿지 회귀로 새 모델에 옮겨, 재학습한 탐지기와 평균 AUROC 약 0.02 차이 이내의 성능을 확인했다.",
+          "url": "https://arxiv.org/abs/2612.11554v1",
+          "date": "2026-12-07",
+          "source": "arXiv"
+        },
+        {
+          "title": "정확하지만 안전하지 않은 LLM 생성 CUDA 커널",
+          "orig": "Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated CUDA Kernels",
+          "summary": "프론티어·오픈웨이트 모델 8종이 생성한 CUDA 커널을 대규모로 분석해, 테스트를 통과한 커널 약 17개 중 1개가 범위 밖 읽기·미초기화 읽기·데이터 레이스를 일으키며 최적화 루프에서 매 라운드 안전성을 검사하면 위험한 최종 커널이 크게 줄어듦을 보였다.",
+          "url": "https://arxiv.org/abs/2612.06798v1",
           "date": "2026-12-04",
           "source": "arXiv"
         },
@@ -30639,6 +30664,14 @@
       },
       "research": [
         {
+          "title": "멀티 에이전트 거버넌스의 정치경제학",
+          "orig": "The political economy of multi-agent governance",
+          "summary": "Anthropic은 내부 멀티 에이전트 시스템에서 공유지의 비극 등 집단 실패가 나타남을 확인하고, 공유 API 한도 실험에서 규칙을 명시한 지시가 가장 효과적이고 요청당 과금은 거의 효과가 없음을 보였다.",
+          "url": "https://anthropic.com/research/multi-agent-governance",
+          "date": "2026-12-09",
+          "source": "Anthropic Research"
+        },
+        {
           "title": "자기개선 AI를 어떻게 거버넌스할 것인가",
           "orig": "How to govern self-improving AI",
           "summary": "재귀적 자기개선(RSI) 상황에서 인간 통제를 유지하기 위해 sandbox, 단일 gateway, 이중 monitor, 외부 검토 패널, 후속 모델 사람 승인으로 이루어진 거버넌스 구조를 제안하고, 가상 사고 5건으로 시험해 3건은 사전 차단, 담합은 사후 적발, 경보 피로로 인한 오승인은 미적발임을 보였다.",
@@ -30661,14 +30694,6 @@
           "url": "https://arxiv.org/abs/2612.03493v1",
           "date": "2026-12-02",
           "source": "arXiv"
-        },
-        {
-          "title": "휴먼인더루프를 넘어: 정당화 저작권 기반 AI 에이전트 거버넌스",
-          "orig": "Beyond human-in-the-loop: governing AI agents through the authorship of justification",
-          "summary": "AI 에이전트가 판단의 근거까지 만들어내는 조직 환경에서 휴먼인더루프가 형식적 승인에 그친다고 지적하고, 재구성 가능성·이의 제기 가능성·역할 분리를 갖춘 인식적 거버넌스와 인식적 감사를 제안한 관점 논문.",
-          "url": "https://www.emerald.com/cemj/article-pdf/doi/10.1108/CEMJ-07-2026-0210/12004929/cemj-07-2026-0210en.pdf",
-          "date": "2026-11-26",
-          "source": "Central European Management Journal"
         }
       ],
       "library_docs": [
@@ -30828,6 +30853,14 @@
       ],
       "library_docs": [
         {
+          "id": "doc-8934820bd751",
+          "title": "대한민국 방송 분야 AI 윤리 원칙",
+          "date": "2026-12-09",
+          "flag": "🇰🇷",
+          "org": "",
+          "kind": "가이드라인·원칙"
+        },
+        {
           "id": "doc-fe4ba81ad642",
           "title": "호주 DCCEEW AI 윤리·거버넌스 프레임워크",
           "date": "2026-11-18",
@@ -30848,14 +30881,6 @@
           "title": "튀르키예 AI 윤리 권고",
           "date": "2026-10-16",
           "flag": "🇹🇷",
-          "org": "",
-          "kind": "가이드라인·원칙"
-        },
-        {
-          "id": "doc-51e42a079880",
-          "title": "브라질 인간 대상 연구 AI 윤리 평가 지침·도구 모음",
-          "date": "2026-10-15",
-          "flag": "🇧🇷",
           "org": "",
           "kind": "가이드라인·원칙"
         }
@@ -32443,6 +32468,14 @@
       ],
       "library_docs": [
         {
+          "id": "doc-922cd6b53468",
+          "title": "AI 성장 가속화와 분배 공정성",
+          "date": "2026-05-05",
+          "flag": "",
+          "org": "Brookings Institution",
+          "kind": "정책보고서"
+        },
+        {
           "id": "doc-acb9b51730c8",
           "title": "인공지능과 기본 권리 영향 보고서",
           "date": "2025-04-30",
@@ -32464,14 +32497,6 @@
           "date": "2025-01-03",
           "flag": "🇺🇸",
           "org": "United States Congress",
-          "kind": "법안"
-        },
-        {
-          "id": "doc-86bd2cceedd4",
-          "title": "뉴욕주 디지털공정성법안(S2277)",
-          "date": "2024-10-04",
-          "flag": "🇺🇸",
-          "org": "",
           "kind": "법안"
         }
       ],
@@ -32866,6 +32891,14 @@
       },
       "research": [
         {
+          "title": "CaP-Safe: 에이전트 생성 로봇 프로그램의 적대적 견고성 벤치마크",
+          "orig": "CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs",
+          "summary": "Isaac Sim의 조작 과제 11개로 코딩 에이전트가 만든 로봇 프로그램의 개발·배포 단계 공격 취약성을 평가했고, 8개 모델에서 안전 점수가 개발 단계 공격 시 평균 28%, 배포 단계 공격 시 32% 하락했다.",
+          "url": "https://arxiv.org/abs/2612.13899v1",
+          "date": "2026-12-08",
+          "source": "arXiv"
+        },
+        {
           "title": "LLM 앱용 경량 멀티모달 프롬프트 주입 탐지 프레임워크",
           "orig": "A Lightweight Multimodal Prompt Injection Detection and Robustness Assessment Framework for LLM Applications",
           "summary": "TF-IDF와 로지스틱 회귀, OCR을 결합해 텍스트·PDF·이미지 입력의 프롬프트 주입을 걸러내는 웹 도구를 구현했고, 703개 프롬프트의 테스트셋에서 정확도 100%를 보고했으나 일반화 근거로는 부족하다고 밝혔다.",
@@ -32887,14 +32920,6 @@
           "summary": "이미지 입력을 받는 구조화 결정 모델(Visual Jev)의 적대적 강건성을 평가하는 800장·3,200문항 벤치마크와 블랙박스 파라미터 탐색 공격(ABPS)을 제안했고, 이미지별 공격은 최대 69.6%, 범용 공격은 미공개 이미지에서 평균 33.15%의 공격 성공률을 보였다.",
           "url": "https://arxiv.org/abs/2611.25435v1",
           "date": "2026-11-19",
-          "source": "arXiv"
-        },
-        {
-          "title": "LLM 기반 로봇 조작의 결함 주입·강건성 평가",
-          "orig": "Alpha: Systematic Fault Injection and Robustness Evaluation for LLM-Driven Embodied Manipulation",
-          "summary": "LLM 기반 로봇 조작 계획에 인지·구동·기구학·계획 단계 결함을 주입해 LLM 플래너와 결정론적 오라클을 150회 비교했고, 성능 격차는 플래너 출력 손상에서만 발생함을 보였다.",
-          "url": "https://arxiv.org/pdf/2610.30197",
-          "date": "2026-10-28",
           "source": "arXiv"
         }
       ],
@@ -34314,36 +34339,36 @@
       ],
       "library_docs": [
         {
+          "id": "doc-4c8207702478",
+          "title": "캐나다 수산해양부 AI 전략",
+          "date": "2026-12-09",
+          "flag": "🇨🇦",
+          "org": "",
+          "kind": "전략·정책"
+        },
+        {
+          "id": "doc-03060a10c409",
+          "title": "그리스 AI 미디어 검증·허위정보 탐지 협력",
+          "date": "2026-12-09",
+          "flag": "🇬🇷",
+          "org": "",
+          "kind": "기구·제도"
+        },
+        {
+          "id": "doc-8934820bd751",
+          "title": "대한민국 방송 분야 AI 윤리 원칙",
+          "date": "2026-12-09",
+          "flag": "🇰🇷",
+          "org": "",
+          "kind": "가이드라인·원칙"
+        },
+        {
           "id": "doc-d742baa3f309",
           "title": "우루과이 국가 AI 리터러시 전략",
           "date": "2026-12-08",
           "flag": "🇺🇾",
           "org": "",
           "kind": "전략·정책"
-        },
-        {
-          "id": "doc-2f784e91a615",
-          "title": "라트비아 CSDD 내부 AI assistant",
-          "date": "2026-12-08",
-          "flag": "🇱🇻",
-          "org": "",
-          "kind": "기타"
-        },
-        {
-          "id": "doc-06de9eedafc2",
-          "title": "영국 AI 챗봇 온라인안전법 불법 콘텐츠 의무 의견수렴",
-          "date": "2026-12-08",
-          "flag": "🇬🇧",
-          "org": "",
-          "kind": "전략·정책"
-        },
-        {
-          "id": "doc-69d021d18fa0",
-          "title": "영국의 첨단 AI 시대 실용적 상호의존 보고서",
-          "date": "2026-12-07",
-          "flag": "🇬🇧",
-          "org": "Carnegie Endowment for International Peace (CEIP)",
-          "kind": "정책보고서"
         }
       ],
       "rel": {
@@ -35864,7 +35889,7 @@
         },
         {
           "id": "doc-03c5edb514c3",
-          "title": "농업용 AI 인증법",
+          "title": "미국 농업용 AI 인증법",
           "date": "2025-01-03",
           "flag": "🇺🇸",
           "org": "United States Congress",
@@ -37251,20 +37276,20 @@
           "source": "arXiv"
         },
         {
-          "title": "생성형 AI가 바꾸는 데이터 프라이버시와 사이버 위험",
-          "orig": "Smart Algorithms, Smarter Threats: How Generative AI is Reshaping Data Privacy and Cyber Risk",
-          "summary": "적대적 프롬프트(악의적 질의, 연구 목적 질의, 탈옥)로 생성형 AI 모델을 파이썬 기반으로 시험해, 직접적인 악성 프롬프트에는 견고하지만 간접 프롬프트에는 여전히 취약함을 보였다.",
-          "url": "https://doi.org/10.51584/ijrias.2026.11110024",
-          "date": "2026-11-23",
-          "source": "International Journal of Research and Innovation in Applied Science"
-        },
-        {
           "title": "AI 취약점 악용: 딥페이크의 보안·프라이버시 위협",
           "orig": "Exploiting AI Vulnerabilities: The Deepfake Threat to Cybersecurity, Privacy, and Trust",
           "summary": "딥페이크를 비롯한 적대적 공격·데이터 오염·모델 역전 등 AI 취약점과 포렌식·적대적 학습 같은 탐지·완화 기법, GDPR 등 법적 쟁점을 개관한다.",
           "url": "https://doi.org/10.1201/9781003630579-5",
           "date": "2026-11-23",
           "source": "CRC Press eBooks"
+        },
+        {
+          "title": "생성형 AI가 바꾸는 데이터 프라이버시와 사이버 위험",
+          "orig": "Smart Algorithms, Smarter Threats: How Generative AI is Reshaping Data Privacy and Cyber Risk",
+          "summary": "적대적 프롬프트(악의적 질의, 연구 목적 질의, 탈옥)로 생성형 AI 모델을 파이썬 기반으로 시험해, 직접적인 악성 프롬프트에는 견고하지만 간접 프롬프트에는 여전히 취약함을 보였다.",
+          "url": "https://doi.org/10.51584/ijrias.2026.11110024",
+          "date": "2026-11-23",
+          "source": "International Journal of Research and Innovation in Applied Science"
         }
       ],
       "library_docs": [
